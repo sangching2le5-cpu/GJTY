@@ -1,0 +1,2417 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Office English Mastery | Unit 1–16</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        pastelBlue: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            200: '#bae0fd',
+                            300: '#7cc7fc',
+                            400: '#38aaf8',
+                            500: '#0e8fe9',
+                            600: '#0271c7',
+                        },
+                        pastelOrange: {
+                            50: '#fff8f1',
+                            100: '#feecdc',
+                            200: '#fcd9bd',
+                            300: '#fdba8c',
+                            400: '#ff8a4c',
+                            500: '#ff5a1f',
+                            600: '#d03801',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar & Flip Card 3D */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-3d {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        /* Smooth transitions */
+        .card-transition {
+            transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #475569;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
+
+    <!-- Top Mobile Header -->
+    <header class="lg:hidden sticky top-0 z-30 bg-white/90 dark:bg-slate-800/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-700 px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <button id="mobileMenuBtn" class="p-2 rounded-xl bg-pastelBlue-50 dark:bg-slate-700 text-pastelBlue-600 dark:text-pastelBlue-300 hover:bg-pastelBlue-100">
+                <i class="fas fa-bars text-lg"></i>
+            </button>
+            <div class="flex items-center gap-2">
+                <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-pastelBlue-400 to-pastelOrange-400 flex items-center justify-center text-white font-bold shadow-sm">OE</span>
+                <span class="font-bold text-slate-800 dark:text-white tracking-tight">Office English</span>
+            </div>
+        </div>
+        <button id="darkModeToggleMobile" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-amber-300">
+            <i class="fas fa-moon dark:hidden"></i>
+            <i class="fas fa-sun hidden dark:inline"></i>
+        </button>
+    </header>
+
+    <div class="flex flex-1 relative">
+        <!-- Sidebar Overlay for Mobile -->
+        <div id="sidebarOverlay" class="fixed inset-0 bg-slate-900/50 z-30 hidden lg:hidden backdrop-blur-xs"></div>
+
+        <!-- Sidebar Navigation -->
+        <aside id="sidebar" class="fixed lg:sticky top-0 left-0 z-40 h-screen w-72 bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 transform -translate-x-full lg:translate-x-0 transition-transform duration-300 flex flex-col justify-between overflow-y-auto">
+            <div>
+                <!-- Brand Header -->
+                <div class="p-5 border-b border-slate-100 dark:border-slate-700/70 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-pastelBlue-500 to-pastelOrange-400 flex items-center justify-center text-white font-extrabold text-lg shadow-md">
+                            OE
+                        </div>
+                        <div>
+                            <h1 class="font-bold text-base text-slate-800 dark:text-white leading-tight">Office English</h1>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Units 1–16 Mastery</p>
+                        </div>
+                    </div>
+                    <button id="closeSidebarBtn" class="lg:hidden p-2 text-slate-400 hover:text-slate-600">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <!-- Navigation Links -->
+                <nav class="p-3 space-y-1" id="mainNav">
+                    <button data-view="dashboard" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all bg-pastelBlue-50 text-pastelBlue-600 dark:bg-slate-700 dark:text-pastelBlue-300">
+                        <i class="fas fa-chart-pie w-5 text-center"></i>
+                        <span>Dashboard</span>
+                    </button>
+                    <button data-view="units" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <i class="fas fa-layer-group w-5 text-center"></i>
+                        <span>Units (1–16)</span>
+                    </button>
+
+                    <div class="pt-3 pb-1 px-3 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Study Modes</div>
+                    <button data-view="learn" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <i class="fas fa-book-open w-5 text-center text-pastelBlue-500"></i>
+                        <span>Learn Vocabulary</span>
+                    </button>
+                    <button data-view="flashcards" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <i class="fas fa-clone w-5 text-center text-pastelOrange-500"></i>
+                        <span>Flashcards</span>
+                    </button>
+
+                    <div class="pt-3 pb-1 px-3 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Practice Exercises</div>
+                    <button data-view="ex_def_to_word" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <i class="fas fa-spell-check w-5 text-center text-emerald-500"></i>
+                        <span>Choose Vocabulary</span>
+                    </button>
+                    <button data-view="ex_word_to_def" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <i class="fas fa-align-left w-5 text-center text-indigo-500"></i>
+                        <span>Choose Definition</span>
+                    </button>
+                    <button data-view="ex_context" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <i class="fas fa-pen-nib w-5 text-center text-amber-500"></i>
+                        <span>Vocabulary in Context</span>
+                    </button>
+                    <button data-view="ex_vi_to_en" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <i class="fas fa-language w-5 text-center text-cyan-500"></i>
+                        <span>Vietnamese to English</span>
+                    </button>
+
+                    <div class="pt-3 pb-1 px-3 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Evaluation & Review</div>
+                    <button data-view="mistakes" class="nav-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-rotate-left w-5 text-center text-rose-500"></i>
+                            <span>Mistake Review</span>
+                        </div>
+                        <span id="sidebarMistakeBadge" class="px-2 py-0.5 text-xs font-semibold rounded-full bg-rose-100 text-rose-600 dark:bg-rose-900/40 dark:text-rose-300">0</span>
+                    </button>
+                    <button data-view="test" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <i class="fas fa-stopwatch w-5 text-center text-purple-500"></i>
+                        <span>Test Mode</span>
+                    </button>
+                    <button data-view="progress" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all">
+                        <i class="fas fa-chart-line w-5 text-center text-teal-500"></i>
+                        <span>Progress & Data</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- Sidebar Footer -->
+            <div class="p-4 border-t border-slate-100 dark:border-slate-700/70 space-y-2">
+                <button id="darkModeToggleDesktop" class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-medium bg-slate-100 dark:bg-slate-700/70 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                    <span class="flex items-center gap-2">
+                        <i class="fas fa-moon dark:hidden text-slate-500"></i>
+                        <i class="fas fa-sun hidden dark:inline text-amber-400"></i>
+                        <span id="themeLabel">Dark Mode</span>
+                    </span>
+                    <span class="text-xs px-2 py-0.5 rounded-md bg-white dark:bg-slate-600 shadow-xs">Switch</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto w-full">
+            <div id="appContainer"></div>
+        </main>
+    </div>
+
+    <!-- Custom Modal Dialog (Replaces alert/confirm) -->
+    <div id="customModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-xs p-4">
+        <div class="bg-white dark:bg-slate-800 rounded-2xl max-w-md w-full p-6 shadow-xl border border-slate-200 dark:border-slate-700 transform transition-all">
+            <div class="flex items-center gap-3 mb-3">
+                <div id="modalIcon" class="w-10 h-10 rounded-xl bg-pastelOrange-100 text-pastelOrange-600 flex items-center justify-center text-lg">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h3 id="modalTitle" class="text-lg font-bold text-slate-800 dark:text-white">Confirmation</h3>
+            </div>
+            <p id="modalMessage" class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed"></p>
+            <div class="flex justify-end gap-3" id="modalActions"></div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-800 dark:bg-slate-700 text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-3 text-sm font-medium">
+            <i id="toastIcon" class="fas fa-check-circle text-emerald-400"></i>
+            <span id="toastText">Saved!</span>
+        </div>
+    </div>
+
+<script>
+/**
+ * ============================================================================
+ * COMPLETE OFFICE ENGLISH VOCABULARY DATABASE (UNITS 1 - 16)
+ * Preserves every single word, phrase, abbreviation, POS, Vietnamese meaning,
+ * English definition, and duplicate items across units as requested.
+ * ============================================================================
+ */
+const UNITS_META = [
+    { unit: 1, title: "Office Supplies", viTitle: "Đồ dùng văn phòng" },
+    { unit: 2, title: "Office Furniture", viTitle: "Nội thất văn phòng" },
+    { unit: 3, title: "Office Documents", viTitle: "Tài liệu văn phòng" },
+    { unit: 4, title: "Greeting Visitors", viTitle: "Chào đón khách" },
+    { unit: 5, title: "Qualities of a Good Employee", viTitle: "Phẩm chất của một nhân viên tốt" },
+    { unit: 6, title: "Departments", viTitle: "Các phòng ban" },
+    { unit: 7, title: "Answering the Phone", viTitle: "Trả lời điện thoại" },
+    { unit: 8, title: "Making Appointments", viTitle: "Đặt lịch hẹn" },
+    { unit: 9, title: "Business Letters", viTitle: "Thư thương mại" },
+    { unit: 10, title: "Graphs and Charts", viTitle: "Biểu đồ" },
+    { unit: 11, title: "Writing Invitations", viTitle: "Viết thư mời" },
+    { unit: 12, title: "Business Communication", viTitle: "Giao tiếp trong kinh doanh" },
+    { unit: 13, title: "Meetings", viTitle: "Các cuộc họp" },
+    { unit: 14, title: "Conference Equipment", viTitle: "Thiết bị hội nghị" },
+    { unit: 15, title: "Company Activities", viTitle: "Hoạt động công ty" },
+    { unit: 16, title: "Administrative Assistant", viTitle: "Trợ lý hành chính" }
+];
+
+const RAW_VOCAB_DATA = [
+    // UNIT 1: OFFICE SUPPLIES (12 items)
+    { u: 1, w: "Office supplies", pos: "N", ipa: "/ˈɒf.ɪs səˌplaɪz/", vi: "Đồ dùng văn phòng", def: "Items used in an office for writing, printing, organizing, and doing daily work.", ex: "Please check the storage room before ordering new office supplies.", cloze: "Please check the storage room before ordering new ______." },
+    { u: 1, w: "Supplies", pos: "N", ipa: "/səˈplaɪz/", vi: "Vật dụng, đồ dùng", def: "Things that are needed for a particular activity or purpose.", ex: "Our department is running low on basic printing supplies.", cloze: "Our department is running low on basic printing ______." },
+    { u: 1, w: "Pen", pos: "N", ipa: "/pen/", vi: "Bút", def: "A writing instrument that uses ink.", ex: "Could you lend me a blue pen to sign this contract?", cloze: "Could you lend me a blue ______ to sign this contract?" },
+    { u: 1, w: "Tape", pos: "N", ipa: "/teɪp/", vi: "Băng keo", def: "A narrow strip of material used to stick things together.", ex: "We need strong packing tape to seal these shipping boxes.", cloze: "We need strong packing ______ to seal these shipping boxes." },
+    { u: 1, w: "Folder", pos: "N", ipa: "/ˈfəʊl.dər/", vi: "Bìa hồ sơ, tập đựng tài liệu", def: "A cover used to keep papers and documents together.", ex: "Put all the signed invoices into the yellow manila folder.", cloze: "Put all the signed invoices into the yellow manila ______." },
+    { u: 1, w: "In charge of", pos: "Phrase", ipa: "/ɪn tʃɑːdʒ əv/", vi: "Phụ trách", def: "Responsible for managing or taking care of something or someone.", ex: "Sarah is in charge of ordering stationery for the whole floor.", cloze: "Sarah is ______ ordering stationery for the whole floor." },
+    { u: 1, w: "Staple", pos: "V/N", ipa: "/ˈsteɪ.pəl/", vi: "Ghim, đóng ghim", def: "To fasten papers together using a small metal clip; a small metal clip used for this purpose.", ex: "Please staple the receipt to the top corner of your expense report.", cloze: "Please ______ the receipt to the top corner of your expense report." },
+    { u: 1, w: "Stapler", pos: "N", ipa: "/ˈsteɪ.plər/", vi: "Cái dập ghim", def: "A device used to fasten sheets of paper together with staples.", ex: "My stapler is jammed, so I cannot attach these pages together.", cloze: "My ______ is jammed, so I cannot attach these pages together." },
+    { u: 1, w: "Paperclip", pos: "N", ipa: "/ˈpeɪ.pə.klɪp/", vi: "Kẹp giấy", def: "A small piece of bent wire used to hold sheets of paper together.", ex: "Use a paperclip instead of a staple if you need to separate the pages later.", cloze: "Use a ______ instead of a staple if you need to separate the pages later." },
+    { u: 1, w: "Correction fluid", pos: "N", ipa: "/kəˈrek.ʃən ˌfluː.ɪd/", vi: "Bút xóa, nước xóa", def: "A white liquid used to cover mistakes in writing or typing.", ex: "She used correction fluid to cover a small typo on the printed form.", cloze: "She used ______ to cover a small typo on the printed form." },
+    { u: 1, w: "Office supply store", pos: "N", ipa: "/ˈɒf.ɪs səˌplaɪ stɔːr/", vi: "Cửa hàng văn phòng phẩm", def: "A shop that sells items used in offices, such as paper, pens, and folders.", ex: "We bought extra printer cartridges at the local office supply store.", cloze: "We bought extra printer cartridges at the local ______." },
+    { u: 1, w: "Order", pos: "V/N", ipa: "/ˈɔː.dər/", vi: "Đặt hàng, đơn hàng", def: "To ask for goods or services to be supplied; a request for goods or services.", ex: "We need to order ten boxes of A4 paper before Friday.", cloze: "We need to ______ ten boxes of A4 paper before Friday." },
+
+    // UNIT 2: OFFICE FURNITURE (13 items)
+    { u: 2, w: "Office furniture", pos: "N", ipa: "/ˈɒf.ɪs ˈfɜː.nɪ.tʃər/", vi: "Nội thất văn phòng", def: "Furniture used in an office, such as desks, chairs, and cabinets.", ex: "The company invested in ergonomic office furniture for the new branch.", cloze: "The company invested in ergonomic ______ for the new branch." },
+    { u: 2, w: "Coat rack", pos: "N", ipa: "/ˈkəʊt ræk/", vi: "Giá treo áo", def: "A stand or structure used for hanging coats and jackets.", ex: "Visitors can hang their wet umbrellas and jackets on the coat rack near the door.", cloze: "Visitors can hang their jackets on the ______ near the entrance." },
+    { u: 2, w: "Filing cabinet", pos: "N", ipa: "/ˈfaɪ.lɪŋ ˌkæb.ɪ.nət/", vi: "Tủ hồ sơ", def: "A cabinet used for storing documents and files.", ex: "Confidential employee records are locked inside the metal filing cabinet.", cloze: "Confidential employee records are locked inside the metal ______." },
+    { u: 2, w: "Office desk", pos: "N", ipa: "/ˈɒf.ɪs desk/", vi: "Bàn làm việc văn phòng", def: "A desk used for working in an office.", ex: "He keeps his computer monitor, keyboard, and planner neatly on his office desk.", cloze: "He keeps his computer monitor and planner neatly on his ______." },
+    { u: 2, w: "Reception desk", pos: "N", ipa: "/rɪˈsep.ʃən desk/", vi: "Quầy lễ tân", def: "A desk where visitors are welcomed and information is provided.", ex: "All guests must stop at the reception desk upon arriving on the first floor.", cloze: "All guests must stop at the ______ upon arriving on the first floor." },
+    { u: 2, w: "Shelf", pos: "N", ipa: "/ʃelf/", vi: "Kệ, giá", def: "A flat surface used for storing or displaying things.", ex: "Please put the company directory back on the top shelf.", cloze: "Please put the company directory back on the top ______." },
+    { u: 2, w: "Shelves", pos: "N", ipa: "/ʃelvz/", vi: "Các kệ", def: "The plural form of shelf.", ex: "The archive room has rows of wooden shelves filled with binders.", cloze: "The archive room has rows of wooden ______ filled with binders." },
+    { u: 2, w: "Office chair", pos: "N", ipa: "/ˈɒf.ɪs tʃeər/", vi: "Ghế văn phòng", def: "A chair designed for people to sit on while working at a desk.", ex: "An adjustable office chair helps prevent back pain during long workdays.", cloze: "An adjustable ______ helps prevent back pain during long workdays." },
+    { u: 2, w: "Traditional", pos: "Adj", ipa: "/trəˈdɪʃ.ən.əl/", vi: "Truyền thống", def: "Following customs, styles, or ideas that have existed for a long time.", ex: "The law firm prefers traditional dark wood furniture in its boardroom.", cloze: "The law firm prefers ______ dark wood furniture in its boardroom." },
+    { u: 2, w: "Modern", pos: "Adj", ipa: "/ˈmɒd.ən/", vi: "Hiện đại", def: "Related to the present time or using new styles and technology.", ex: "Our startup chose a modern open-plan office design with glass walls.", cloze: "Our startup chose a ______ open-plan office design with glass walls." },
+    { u: 2, w: "Retailer", pos: "N", ipa: "/ˈriː.teɪ.lər/", vi: "Nhà bán lẻ", def: "A person or business that sells goods directly to customers.", ex: "We bought all our meeting room tables from a trusted furniture retailer.", cloze: "We bought all our meeting room tables from a trusted furniture ______." },
+    { u: 2, w: "A large selection of", pos: "Phrase", ipa: "/ə lɑːdʒ səˈlek.ʃən əv/", vi: "Nhiều sự lựa chọn", def: "A wide range of different items or products to choose from.", ex: "Their showroom offers a large selection of ergonomic chairs and standing desks.", cloze: "Their showroom offers ______ ergonomic chairs and standing desks." },
+    { u: 2, w: "Brand new line", pos: "N", ipa: "/ˌbrænd njuː ˈlaɪn/", vi: "Dòng sản phẩm hoàn toàn mới", def: "A new group or range of products offered by a company.", ex: "The catalog features a brand new line of eco-friendly office desks.", cloze: "The catalog features a ______ of eco-friendly office desks." },
+    { u: 2, w: "Delivery charge", pos: "N", ipa: "/dɪˈlɪv.ər.i tʃɑːdʒ/", vi: "Phí giao hàng", def: "The money paid for delivering goods to a customer.", ex: "If our order exceeds $500, the supplier will waive the delivery charge.", cloze: "If our order exceeds $500, the supplier will waive the ______." },
+
+    // UNIT 3: OFFICE DOCUMENTS (13 items)
+    { u: 3, w: "Document", pos: "N", ipa: "/ˈdɒk.jə.mənt/", vi: "Tài liệu", def: "A piece of written, printed, or electronic information.", ex: "Please save the document as a PDF before emailing it to the client.", cloze: "Please save the ______ as a PDF before emailing it to the client." },
+    { u: 3, w: "Prepare", pos: "V", ipa: "/prɪˈpeər/", vi: "Chuẩn bị", def: "To make something ready for use or for a particular purpose.", ex: "The assistant helped prepare the financial reports for the board meeting.", cloze: "The assistant helped ______ the financial reports for the board meeting." },
+    { u: 3, w: "Fax", pos: "N/V", ipa: "/fæks/", vi: "Máy fax, gửi fax", def: "A machine that sends documents over telephone lines; to send a document using this machine.", ex: "Even though email is common, some banks still ask us to fax signed forms.", cloze: "Even though email is common, some banks still ask us to ______ signed forms." },
+    { u: 3, w: "Memo", pos: "N", ipa: "/ˈmem.əʊ/", vi: "Bản ghi nhớ", def: "A short written message used for communication within an organization.", ex: "HR sent out an internal memo regarding the updated holiday schedule.", cloze: "HR sent out an internal ______ regarding the updated holiday schedule." },
+    { u: 3, w: "Keep track of", pos: "Phrase", ipa: "/kiːp træk əv/", vi: "Theo dõi, quản lý", def: "To follow or monitor the progress or information about something.", ex: "We use a shared spreadsheet to keep track of all incoming invoices.", cloze: "We use a shared spreadsheet to ______ all incoming invoices." },
+    { u: 3, w: "Receipt", pos: "N", ipa: "/rɪˈsiːt/", vi: "Biên lai", def: "A document showing that money has been paid for something.", ex: "Remember to ask for a receipt when paying for the client lunch.", cloze: "Remember to ask for a ______ when paying for the client lunch." },
+    { u: 3, w: "Business letter", pos: "N", ipa: "/ˈbɪz.nɪs ˌlet.ər/", vi: "Thư thương mại", def: "A formal letter written for business purposes.", ex: "A formal business letter should always include the date and recipient's address.", cloze: "A formal ______ should always include the date and recipient's address." },
+    { u: 3, w: "Fill out", pos: "Phrasal verb", ipa: "/fɪl aʊt/", vi: "Điền vào", def: "To complete a form by writing the required information.", ex: "New applicants must fill out this registration form completely.", cloze: "New applicants must ______ this registration form completely." },
+    { u: 3, w: "Order form", pos: "N", ipa: "/ˈɔː.dər fɔːm/", vi: "Mẫu đơn đặt hàng", def: "A form used to request goods or services.", ex: "Please double-check the item codes on the order form before submitting it.", cloze: "Please double-check the item codes on the ______ before submitting it." },
+    { u: 3, w: "Secretary", pos: "N", ipa: "/ˈsek.rə.tər.i/", vi: "Thư ký", def: "A person who performs administrative tasks and helps manage office work.", ex: "The director's secretary manages his daily schedule and correspondence.", cloze: "The director's ______ manages his daily schedule and correspondence." },
+    { u: 3, w: "Client", pos: "N", ipa: "/ˈklaɪ.ənt/", vi: "Khách hàng", def: "A person or organization that receives professional services.", ex: "We are preparing a legal proposal for a major corporate client.", cloze: "We are preparing a legal proposal for a major corporate ______." },
+    { u: 3, w: "Law firm", pos: "N", ipa: "/ˈlɔː fɜːm/", vi: "Công ty luật", def: "A business that provides legal services.", ex: "She works as a senior paralegal at a prestigious downtown law firm.", cloze: "She works as a senior paralegal at a prestigious downtown ______." },
+    { u: 3, w: "Cover letter", pos: "N", ipa: "/ˈkʌv.ər ˌlet.ər/", vi: "Thư xin việc, thư giới thiệu kèm hồ sơ", def: "A letter sent with a CV to explain why someone is suitable for a job.", ex: "Tailor your cover letter to highlight the skills mentioned in the job ad.", cloze: "Tailor your ______ to highlight the skills mentioned in the job ad." },
+
+    // UNIT 4: GREETING VISITORS (13 items)
+    { u: 4, w: "Receptionist", pos: "N", ipa: "/rɪˈsep.ʃən.ɪst/", vi: "Nhân viên lễ tân", def: "A person who welcomes visitors and answers questions at an office or hotel.", ex: "The receptionist greeted us with a warm smile and offered us coffee.", cloze: "The ______ greeted us with a warm smile and offered us coffee." },
+    { u: 4, w: "Greet", pos: "V", ipa: "/ɡriːt/", vi: "Chào đón", def: "To welcome or say hello to someone when they arrive.", ex: "It is important to greet every guest promptly when they walk through the door.", cloze: "It is important to ______ every guest promptly when they walk through the door." },
+    { u: 4, w: "Welcomed", pos: "V/Adj", ipa: "/ˈwel.kəmd/", vi: "Được chào đón", def: "Received or greeted in a friendly way.", ex: "A hospitable office environment makes every client feel valued and welcomed.", cloze: "A hospitable office environment makes every client feel valued and ______." },
+    { u: 4, w: "Introduce yourself", pos: "Phrase", ipa: "/ˌɪn.trəˈdʒuːs jɔːˈself/", vi: "Tự giới thiệu", def: "To tell someone your name and information about yourself.", ex: "When meeting a new partner, shake hands firmly and introduce yourself clearly.", cloze: "When meeting a new partner, shake hands firmly and ______ clearly." },
+    { u: 4, w: "Introduction", pos: "N", ipa: "/ˌɪn.trəˈdʌk.ʃən/", vi: "Lời giới thiệu", def: "The act of presenting someone to another person or giving basic information.", ex: "After a brief introduction, the sales manager began his presentation.", cloze: "After a brief ______, the sales manager began his presentation." },
+    { u: 4, w: "Explain", pos: "V", ipa: "/ɪkˈspleɪn/", vi: "Giải thích", def: "To make something clear or easy to understand.", ex: "Could you explain the company's security procedures to our new guests?", cloze: "Could you ______ the company's security procedures to our new guests?" },
+    { u: 4, w: "Title", pos: "N", ipa: "/ˈtaɪ.təl/", vi: "Chức danh", def: "A word or name that shows someone's position or job.", ex: "Her official job title is Senior Operations Coordinator.", cloze: "Her official job ______ is Senior Operations Coordinator." },
+    { u: 4, w: "Meet", pos: "V", ipa: "/miːt/", vi: "Gặp", def: "To see or come together with someone.", ex: "Mr. Tanaka is waiting in the lobby to meet the marketing director.", cloze: "Mr. Tanaka is waiting in the lobby to ______ the marketing director." },
+    { u: 4, w: "Small talk", pos: "N", ipa: "/ˈsmɔːl tɔːk/", vi: "Trò chuyện xã giao", def: "Casual conversation about unimportant topics, often used to be polite.", ex: "Making polite small talk about the weather helps visitors relax before a meeting.", cloze: "Making polite ______ about the weather helps visitors relax before a meeting." },
+    { u: 4, w: "Sign in", pos: "Phrasal verb", ipa: "/saɪn ɪn/", vi: "Đăng ký, ghi tên", def: "To record your arrival by writing your name or details.", ex: "The receptionist asked the visitor to sign in before entering the office.", cloze: "The receptionist asked the visitor to ______ before entering the office." },
+    { u: 4, w: "Visitor's pass", pos: "N", ipa: "/ˈvɪz.ɪ.təz pɑːs/", vi: "Thẻ khách", def: "A card that allows a visitor to enter or stay in a particular place.", ex: "Please wear your visitor's pass visibly while inside the building.", cloze: "Please wear your ______ visibly while inside the building." },
+    { u: 4, w: "First impression", pos: "N", ipa: "/ˌfɜːst ɪmˈpreʃ.ən/", vi: "Ấn tượng đầu tiên", def: "The opinion or feeling you have about someone when you meet them for the first time.", ex: "A clean lobby and polite staff create a positive first impression.", cloze: "A clean lobby and polite staff create a positive ______." },
+    { u: 4, w: "Professional", pos: "Adj", ipa: "/prəˈfeʃ.ən.əl/", vi: "Chuyên nghiệp", def: "Showing the skills, behaviour, and standards expected in a job.", ex: "Maintaining a calm and professional attitude is essential at the front desk.", cloze: "Maintaining a calm and ______ attitude is essential at the front desk." },
+
+    // UNIT 5: QUALITIES OF A GOOD EMPLOYEE (12 items)
+    { u: 5, w: "Quality", pos: "N", ipa: "/ˈkwɒl.ə.ti/", vi: "Phẩm chất", def: "A characteristic or feature that someone or something has.", ex: "Attention to detail is a key quality we look for in administrative staff.", cloze: "Attention to detail is a key ______ we look for in administrative staff." },
+    { u: 5, w: "Hard-working", pos: "Adj", ipa: "/ˌhɑːdˈwɜː.kɪŋ/", vi: "Chăm chỉ", def: "Putting a lot of effort into your work.", ex: "She is a hard-working employee who always stays focused until tasks are done.", cloze: "She is a ______ employee who always stays focused until tasks are done." },
+    { u: 5, w: "Organized", pos: "Adj", ipa: "/ˈɔː.ɡən.aɪzd/", vi: "Có tổ chức, ngăn nắp", def: "Able to plan and arrange things in an orderly way.", ex: "Being organized allows him to manage multiple deadlines without stress.", cloze: "Being ______ allows him to manage multiple deadlines without stress." },
+    { u: 5, w: "Efficient", pos: "Adj", ipa: "/ɪˈfɪʃ.ənt/", vi: "Hiệu quả", def: "Working well without wasting time, energy, or resources.", ex: "The new digital filing system makes document retrieval much more efficient.", cloze: "The new digital filing system makes document retrieval much more ______." },
+    { u: 5, w: "Reliable", pos: "Adj", ipa: "/rɪˈlaɪ.ə.bəl/", vi: "Đáng tin cậy", def: "Someone who can be trusted to do what they promise.", ex: "Managers appreciate reliable team members who consistently meet deadlines.", cloze: "Managers appreciate ______ team members who consistently meet deadlines." },
+    { u: 5, w: "Successful", pos: "Adj", ipa: "/səkˈses.fəl/", vi: "Thành công", def: "Achieving the goals or results you want.", ex: "Thanks to thorough preparation, the product launch was extremely successful.", cloze: "Thanks to thorough preparation, the product launch was extremely ______." },
+    { u: 5, w: "Qualified", pos: "Adj", ipa: "/ˈkwɒl.ɪ.faɪd/", vi: "Đủ trình độ, có năng lực", def: "Having the education, training, or skills needed for a job.", ex: "We interviewed several highly qualified candidates for the accounting role.", cloze: "We interviewed several highly ______ candidates for the accounting role." },
+    { u: 5, w: "Experience", pos: "N", ipa: "/ɪkˈspɪə.ri.əns/", vi: "Kinh nghiệm", def: "Knowledge or skills gained from doing something.", ex: "Applicants should have at least three years of experience in customer service.", cloze: "Applicants should have at least three years of ______ in customer service." },
+    { u: 5, w: "Friendly", pos: "Adj", ipa: "/ˈfrend.li/", vi: "Thân thiện", def: "Kind and pleasant towards other people.", ex: "A friendly demeanor helps build strong relationships with coworkers.", cloze: "A ______ demeanor helps build strong relationships with coworkers." },
+    { u: 5, w: "Polite", pos: "Adj", ipa: "/pəˈlaɪt/", vi: "Lịch sự", def: "Showing good manners and respect for others.", ex: "Even when dealing with complaints, staff must remain polite and helpful.", cloze: "Even when dealing with complaints, staff must remain ______ and helpful." },
+    { u: 5, w: "Familiar", pos: "Adj", ipa: "/fəˈmɪl.i.ər/", vi: "Quen thuộc", def: "Knowing or recognizing something because you have seen or experienced it before.", ex: "The new assistant is already familiar with our accounting software.", cloze: "The new assistant is already ______ with our accounting software." },
+    { u: 5, w: "Personal assistant (PA)", pos: "N", ipa: "/ˈpɜː.sən.əl əˈsɪs.tənt/", vi: "Trợ lý cá nhân", def: "A person who helps someone with administrative and personal work.", ex: "The CEO's personal assistant (PA) arranges all his international travel.", cloze: "The CEO's ______ arranges all his international travel." },
+
+    // UNIT 6: DEPARTMENTS (13 items)
+    { u: 6, w: "Purchasing department", pos: "N", ipa: "/ˈpɜː.tʃə.sɪŋ dɪˌpɑːt.mənt/", vi: "Phòng mua hàng", def: "The department responsible for buying goods and services for a company.", ex: "The purchasing department negotiates bulk discounts with equipment suppliers.", cloze: "The ______ negotiates bulk discounts with equipment suppliers." },
+    { u: 6, w: "Employee", pos: "N", ipa: "/ɪmˈplɔɪ.iː/", vi: "Nhân viên", def: "A person who works for a company or organization and receives payment.", ex: "Every full-time employee receives health insurance and annual leave.", cloze: "Every full-time ______ receives health insurance and annual leave." },
+    { u: 6, w: "Marketing department", pos: "N", ipa: "/ˈmɑː.kɪ.tɪŋ dɪˌpɑːt.mənt/", vi: "Phòng tiếp thị", def: "The department responsible for promoting products or services and understanding customers.", ex: "The marketing department is launching a new social media campaign next month.", cloze: "The ______ is launching a new social media campaign next month." },
+    { u: 6, w: "Sales department", pos: "N", ipa: "/seɪlz dɪˌpɑːt.mənt/", vi: "Phòng kinh doanh", def: "The department responsible for selling products or services.", ex: "Our sales department exceeded its quarterly revenue target by 15 percent.", cloze: "Our ______ exceeded its quarterly revenue target by 15 percent." },
+    { u: 6, w: "Client", pos: "N", ipa: "/ˈklaɪ.ənt/", vi: "Khách hàng", def: "A person or organization that receives professional services from a business.", ex: "The account manager met with the client to discuss contract renewal.", cloze: "The account manager met with the ______ to discuss contract renewal." },
+    { u: 6, w: "Human resources department", pos: "N", ipa: "/ˌhjuː.mən rɪˈzɔː.sɪz dɪˌpɑːt.mənt/", vi: "Phòng nhân sự", def: "The department responsible for hiring, training, and managing employees.", ex: "Please submit your vacation request form to the human resources department.", cloze: "Please submit your vacation request form to the ______." },
+    { u: 6, w: "Inquire", pos: "V", ipa: "/ɪnˈkwaɪər/", vi: "Hỏi, tìm hiểu", def: "To ask for information about something.", ex: "Several candidates called to inquire about the status of their job applications.", cloze: "Several candidates called to ______ about the status of their job applications." },
+    { u: 6, w: "Vacancy", pos: "N", ipa: "/ˈveɪ.kən.si/", vi: "Vị trí tuyển dụng còn trống", def: "A job that is available for someone to fill.", ex: "There is currently a vacancy for a junior accountant in the finance team.", cloze: "There is currently a ______ for a junior accountant in the finance team." },
+    { u: 6, w: "Talented", pos: "Adj", ipa: "/ˈtæl.ən.tɪd/", vi: "Tài năng", def: "Having a natural ability or skill in a particular area.", ex: "We are looking for a talented individual to lead our creative projects.", cloze: "We are looking for a ______ individual to lead our creative projects." },
+    { u: 6, w: "Graphic designer", pos: "N", ipa: "/ˌɡræf.ɪk dɪˈzaɪ.nər/", vi: "Nhà thiết kế đồ họa", def: "A person who creates visual designs for advertisements, websites, or other materials.", ex: "The graphic designer created an eye-catching logo for the new product.", cloze: "The ______ created an eye-catching logo for the new product." },
+    { u: 6, w: "Recruitment", pos: "N", ipa: "/rɪˈkruːt.mənt/", vi: "Việc tuyển dụng", def: "The process of finding and hiring new employees.", ex: "The HR team handles all stages of recruitment, from screening CVs to interviews.", cloze: "The HR team handles all stages of ______, from screening CVs to interviews." },
+    { u: 6, w: "Hire", pos: "V", ipa: "/haɪər/", vi: "Tuyển dụng, thuê", def: "To employ someone or pay someone to do a job.", ex: "The company plans to hire ten new software engineers this quarter.", cloze: "The company plans to ______ ten new software engineers this quarter." },
+    { u: 6, w: "Brochure", pos: "N", ipa: "/ˈbrəʊ.ʃər/", vi: "Tờ quảng cáo, tập quảng cáo", def: "A small booklet or folded paper containing information about a product, service, or organization.", ex: "Pick up a brochure at the booth to learn more about our consulting services.", cloze: "Pick up a ______ at the booth to learn more about our consulting services." },
+
+    // UNIT 7: ANSWERING THE PHONE (12 items)
+    { u: 7, w: "Etiquette", pos: "N", ipa: "/ˈet.ɪ.ket/", vi: "Phép lịch sự, quy tắc ứng xử", def: "The rules of polite behaviour in a particular situation.", ex: "Proper telephone etiquette includes answering within three rings.", cloze: "Proper telephone ______ includes answering within three rings." },
+    { u: 7, w: "Stressed", pos: "Adj", ipa: "/strest/", vi: "Căng thẳng", def: "Feeling worried or unable to relax because of pressure.", ex: "Try not to sound stressed or rushed when speaking to customers on the phone.", cloze: "Try not to sound ______ or rushed when speaking to customers on the phone." },
+    { u: 7, w: "Courteous", pos: "Adj", ipa: "/ˈkɜː.ti.əs/", vi: "Lịch thiệp", def: "Polite and respectful towards other people.", ex: "Our customer support agents are trained to be courteous at all times.", cloze: "Our customer support agents are trained to be ______ at all times." },
+    { u: 7, w: "Professional", pos: "Adj", ipa: "/prəˈfeʃ.ən.əl/", vi: "Chuyên nghiệp", def: "Behaving appropriately and showing competence at work.", ex: "Always answer business calls with a clear and professional greeting.", cloze: "Always answer business calls with a clear and ______ greeting." },
+    { u: 7, w: "Policy", pos: "N", ipa: "/ˈpɒl.ə.si/", vi: "Chính sách", def: "An official rule or plan used by an organization.", ex: "It is company policy not to give out employees' personal phone numbers.", cloze: "It is company ______ not to give out employees' personal phone numbers." },
+    { u: 7, w: "Ring", pos: "V", ipa: "/rɪŋ/", vi: "Reo, đổ chuông", def: "To make a sound when a telephone receives a call.", ex: "Please do not let the office phone ring more than three times before answering.", cloze: "Please do not let the office phone ______ more than three times before answering." },
+    { u: 7, w: "Caller", pos: "N", ipa: "/ˈkɔː.lər/", vi: "Người gọi điện", def: "A person who makes a telephone call.", ex: "Make sure to write down the caller's name and phone number accurately.", cloze: "Make sure to write down the ______'s name and phone number accurately." },
+    { u: 7, w: "Transfer a call", pos: "Phrase", ipa: "/trænsˈfɜːr ə kɔːl/", vi: "Chuyển cuộc gọi", def: "To connect a telephone call to another person or department.", ex: "Hold the line please while I transfer a call to the billing department.", cloze: "Hold the line please while I ______ to the billing department." },
+    { u: 7, w: "Announce", pos: "V", ipa: "/əˈnaʊns/", vi: "Thông báo", def: "To tell people something officially or clearly.", ex: "Always announce the caller's name before putting the call through to your boss.", cloze: "Always ______ the caller's name before putting the call through to your boss." },
+    { u: 7, w: "Connect", pos: "V", ipa: "/kəˈnekt/", vi: "Kết nối", def: "To join or link two people or things together.", ex: "One moment please, I will connect you to Ms. Davis's extension.", cloze: "One moment please, I will ______ you to Ms. Davis's extension." },
+    { u: 7, w: "Put on hold", pos: "Phrase", ipa: "/pʊt ɒn həʊld/", vi: "Giữ máy, để người gọi chờ", def: "To make someone wait during a telephone call.", ex: "Ask for permission before you put on hold a customer who is calling.", cloze: "Ask for permission before you ______ a customer who is calling." },
+    { u: 7, w: "Leave a message", pos: "Phrase", ipa: "/liːv ə ˈmes.ɪdʒ/", vi: "Để lại lời nhắn", def: "To give information for someone who is not available to answer.", ex: "Mr. Lee is in a meeting; would you like to leave a message?", cloze: "Mr. Lee is in a meeting; would you like to ______?" },
+
+    // UNIT 8: MAKING APPOINTMENTS (11 items)
+    { u: 8, w: "Appointment", pos: "N", ipa: "/əˈpɔɪnt.mənt/", vi: "Cuộc hẹn", def: "A formal arrangement to meet or visit somebody at a particular time, especially for a reason connected with their work.", ex: "I have a 10:00 AM appointment with the financial advisor tomorrow.", cloze: "I have a 10:00 AM ______ with the financial advisor tomorrow." },
+    { u: 8, w: "Arrange", pos: "V", ipa: "/əˈreɪndʒ/", vi: "Sắp xếp", def: "To organize or plan something like a party or meeting.", ex: "Could you arrange a meeting between the two department heads next week?", cloze: "Could you ______ a meeting between the two department heads next week?" },
+    { u: 8, w: "Arrangement", pos: "N", ipa: "/əˈreɪndʒ.mənt/", vi: "Sự sắp xếp", def: "A plan for a future activity.", ex: "We made an arrangement to meet at the client's headquarters on Tuesday.", cloze: "We made an ______ to meet at the client's headquarters on Tuesday." },
+    { u: 8, w: "Book", pos: "V", ipa: "/bʊk/", vi: "Đặt trước, đặt chỗ", def: "To make arrangements to stay in a hotel, go to a concert, or eat at a restaurant at a certain time in the future.", ex: "Please book Conference Room B for our team workshop on Friday morning.", cloze: "Please ______ Conference Room B for our team workshop on Friday morning." },
+    { u: 8, w: "Reschedule", pos: "V", ipa: "/ˌriːˈʃed.juːl/", vi: "Hẹn lại lịch, đổi lịch", def: "To change the time or date of an appointment.", ex: "Due to flight delays, we had to reschedule the interview for Thursday.", cloze: "Due to flight delays, we had to ______ the interview for Thursday." },
+    { u: 8, w: "Make a call", pos: "V phrase", ipa: "/meɪk ə kɔːl/", vi: "Gọi điện", def: "To call someone on the phone.", ex: "I need to make a call to confirm our lunch reservation with the supplier.", cloze: "I need to ______ to confirm our lunch reservation with the supplier." },
+    { u: 8, w: "Free", pos: "Adj", ipa: "/friː/", vi: "Rảnh", def: "Having time to do something.", ex: "Are you free at 2:00 PM today to review the quarterly budget?", cloze: "Are you ______ at 2:00 PM today to review the quarterly budget?" },
+    { u: 8, w: "Available", pos: "Adj", ipa: "/əˈveɪ.lə.bəl/", vi: "Rảnh", def: "Having time to go to a meeting, have lunch, or speak with someone.", ex: "The director is not available this afternoon, but she has time tomorrow morning.", cloze: "The director is not ______ this afternoon, but she has time tomorrow morning." },
+    { u: 8, w: "Clarify", pos: "V", ipa: "/ˈklær.ɪ.faɪ/", vi: "Làm rõ", def: "To make something clearer or easier to understand.", ex: "Let me clarify the exact time and location of tomorrow's briefing.", cloze: "Let me ______ the exact time and location of tomorrow's briefing." },
+    { u: 8, w: "Contact details", pos: "N", ipa: "/ˈkɒn.tækt ˌdiː.teɪlz/", vi: "Chi tiết liên hệ", def: "Information about how to contact someone, such as their telephone number, address, or email address.", ex: "Please leave your contact details so we can reach you if the schedule changes.", cloze: "Please leave your ______ so we can reach you if the schedule changes." },
+    { u: 8, w: "Scheduling details", pos: "N", ipa: "/ˈʃed.juː.lɪŋ ˌdiː.teɪlz/", vi: "Chi tiết cuộc hẹn", def: "Information needed for an appointment or arrangement, such as the date and time.", ex: "Send me the scheduling details so I can add the event to everyone's calendar.", cloze: "Send me the ______ so I can add the event to everyone's calendar." },
+
+    // UNIT 9: BUSINESS LETTERS (12 items)
+    { u: 9, w: "Sender", pos: "N", ipa: "/ˈsen.dər/", vi: "Người gửi", def: "A person who sends something to another person.", ex: "The sender's name and return address appear at the top of the letter.", cloze: "The ______'s name and return address appear at the top of the letter." },
+    { u: 9, w: "Recipient", pos: "N", ipa: "/rɪˈsɪp.i.ənt/", vi: "Người nhận", def: "A person who receives something, such as a letter or package.", ex: "Ensure the recipient's title and company name are spelled correctly.", cloze: "Ensure the ______'s title and company name are spelled correctly." },
+    { u: 9, w: "Salutation", pos: "N", ipa: "/ˌsæl.jəˈteɪ.ʃən/", vi: "Lời chào đầu thư", def: "A greeting used at the beginning of a letter.", ex: "'Dear Mr. Henderson,' is a standard formal salutation in business letters.", cloze: "'Dear Mr. Henderson,' is a standard formal ______ in business letters." },
+    { u: 9, w: "Body", pos: "N", ipa: "/ˈbɒd.i/", vi: "Phần nội dung chính", def: "The main part of a letter or document.", ex: "State the main purpose of your inquiry in the first paragraph of the body.", cloze: "State the main purpose of your inquiry in the first paragraph of the ______." },
+    { u: 9, w: "Keep it brief", pos: "Phrase", ipa: "/kiːp ɪt briːf/", vi: "Giữ nội dung ngắn gọn", def: "To make something short and concise.", ex: "Busy executives appreciate letters that get straight to the point, so keep it brief.", cloze: "Busy executives appreciate letters that get straight to the point, so ______." },
+    { u: 9, w: "Pertinent", pos: "Adj", ipa: "/ˈpɜː.tɪ.nənt/", vi: "Có liên quan, thích hợp", def: "Relevant to the subject being discussed.", ex: "Include only pertinent facts and figures that support your business proposal.", cloze: "Include only ______ facts and figures that support your business proposal." },
+    { u: 9, w: "Closing", pos: "N", ipa: "/ˈkləʊ.zɪŋ/", vi: "Lời kết thư", def: "The words used to end a letter.", ex: "Leave two blank lines after the closing for your handwritten signature.", cloze: "Leave two blank lines after the ______ for your handwritten signature." },
+    { u: 9, w: "Sincerely yours", pos: "Formal closing", ipa: "/sɪnˈsɪə.li jɔːz/", vi: "Trân trọng, chân thành", def: "A formal expression used to end a letter.", ex: "When you know the recipient's name, 'Sincerely yours,' is an appropriate sign-off.", cloze: "When you know the recipient's name, '______,' is an appropriate sign-off." },
+    { u: 9, w: "Respectfully yours", pos: "Formal closing", ipa: "/rɪˈspekt.fəl.i jɔːz/", vi: "Kính trọng, trân trọng", def: "A formal closing that expresses respect.", ex: "He ended his formal letter to the government official with 'Respectfully yours,'", cloze: "He ended his formal letter to the government official with '______,'" },
+    { u: 9, w: "Signature", pos: "N", ipa: "/ˈsɪɡ.nə.tʃər/", vi: "Chữ ký", def: "A person's name written by hand on a document.", ex: "The contract is not legally valid without the manager's signature.", cloze: "The contract is not legally valid without the manager's ______." },
+    { u: 9, w: "Attach", pos: "V", ipa: "/əˈtætʃ/", vi: "Đính kèm", def: "To include a document or file with a letter or email.", ex: "Please attach the updated price list to your reply email.", cloze: "Please ______ the updated price list to your reply email." },
+    { u: 9, w: "Purchase order", pos: "N phrase", ipa: "/ˈpɜː.tʃəs ˌɔː.dər/", vi: "Đơn đặt hàng", def: "A document sent by a buyer to a seller to request goods or services.", ex: "We cannot ship the laptops until we receive an official purchase order.", cloze: "We cannot ship the laptops until we receive an official ______." },
+
+    // UNIT 10: GRAPHS AND CHARTS (11 items)
+    { u: 10, w: "Line graph", pos: "N", ipa: "/ˈlaɪn ɡrɑːf/", vi: "Biểu đồ đường", def: "A graph that uses lines to show changes in figures over time.", ex: "This line graph illustrates the steady growth in online sales over five years.", cloze: "This ______ illustrates the steady growth in online sales over five years." },
+    { u: 10, w: "Demonstrate", pos: "V", ipa: "/ˈdem.ən.streɪt/", vi: "Minh họa, chứng minh", def: "To show or explain how something works or happens.", ex: "The survey results clearly demonstrate a rise in customer satisfaction.", cloze: "The survey results clearly ______ a rise in customer satisfaction." },
+    { u: 10, w: "Increase", pos: "V/N", ipa: "/ɪnˈkriːs/", vi: "Tăng, sự gia tăng", def: "To become greater in number, amount, or size.", ex: "We expect demand for our cloud software to increase next year.", cloze: "We expect demand for our cloud software to ______ next year." },
+    { u: 10, w: "Decrease", pos: "V/N", ipa: "/dɪˈkriːs/", vi: "Giảm, sự sụt giảm", def: "To become smaller in number, amount, or size.", ex: "By switching to digital invoices, we managed to decrease paper waste by 40%.", cloze: "By switching to digital invoices, we managed to ______ paper waste by 40%." },
+    { u: 10, w: "Figure", pos: "N", ipa: "/ˈfɪɡ.ər/", vi: "Con số, số liệu", def: "A number or amount shown in statistics.", ex: "The latest sales figure shows that December was our strongest month.", cloze: "The latest sales ______ shows that December was our strongest month." },
+    { u: 10, w: "Bar graph", pos: "N", ipa: "/ˈbɑː ɡrɑːf/", vi: "Biểu đồ cột", def: "A graph that uses rectangular bars to compare different amounts.", ex: "The bar graph compares the quarterly revenue of all four regional branches.", cloze: "The ______ compares the quarterly revenue of all four regional branches." },
+    { u: 10, w: "Make a comparison", pos: "Phrase", ipa: "/meɪk ə kəmˈpær.ɪ.sən/", vi: "Thực hiện phép so sánh", def: "To examine the similarities and differences between things.", ex: "The chart allows investors to make a comparison between this year and last year.", cloze: "The chart allows investors to ______ between this year and last year." },
+    { u: 10, w: "Measure up", pos: "Phrasal verb", ipa: "/ˈmeʒ.ər ʌp/", vi: "Đạt tiêu chuẩn, đáp ứng yêu cầu", def: "To be good enough or meet a particular standard.", ex: "We need to see how our new product features measure up against rival brands.", cloze: "We need to see how our new product features ______ against rival brands." },
+    { u: 10, w: "Competitor", pos: "N", ipa: "/kəmˈpet.ɪ.tər/", vi: "Đối thủ cạnh tranh", def: "A person or company competing against another.", ex: "Our main competitor recently lowered its prices to attract budget buyers.", cloze: "Our main ______ recently lowered its prices to attract budget buyers." },
+    { u: 10, w: "Pie chart", pos: "N", ipa: "/ˈpaɪ tʃɑːt/", vi: "Biểu đồ tròn", def: "A circular chart divided into sections to represent proportions.", ex: "The pie chart shows what percentage of our budget goes to marketing.", cloze: "The ______ shows what percentage of our budget goes to marketing." },
+    { u: 10, w: "The big picture", pos: "Phrase", ipa: "/ðə bɪɡ ˈpɪk.tʃər/", vi: "Bức tranh tổng thể", def: "The overall view of a situation rather than its individual details.", ex: "Instead of focusing on minor daily fluctuations, look at the big picture.", cloze: "Instead of focusing on minor daily fluctuations, look at ______." },
+
+    // UNIT 11: WRITING INVITATIONS (10 items)
+    { u: 11, w: "Social event", pos: "N", ipa: "/ˌsəʊ.ʃəl ɪˈvent/", vi: "Sự kiện xã hội", def: "An occasion when people gather for entertainment or social activities.", ex: "The annual company picnic is a popular social event for staff and their families.", cloze: "The annual company picnic is a popular ______ for staff and their families." },
+    { u: 11, w: "Invitation", pos: "N", ipa: "/ˌɪn.vɪˈteɪ.ʃən/", vi: "Lời mời, thiệp mời", def: "A request asking someone to attend an event.", ex: "We sent an official invitation to all key stakeholders for the gala dinner.", cloze: "We sent an official ______ to all key stakeholders for the gala dinner." },
+    { u: 11, w: "Host", pos: "N", ipa: "/həʊst/", vi: "Chủ tiệc, người tổ chức", def: "A person who organizes an event and welcomes the guests.", ex: "As the event host, the marketing director welcomed every guest at the entrance.", cloze: "As the event ______, the marketing director welcomed every guest at the entrance." },
+    { u: 11, w: "Product launch", pos: "N phrase", ipa: "/ˈprɒd.ʌkt lɔːntʃ/", vi: "Sự kiện ra mắt sản phẩm", def: "An event organized to introduce a new product to the public.", ex: "Journalists and tech bloggers were invited to the smartphone product launch.", cloze: "Journalists and tech bloggers were invited to the smartphone ______." },
+    { u: 11, w: "Cocktail party", pos: "N", ipa: "/ˈkɒk.teɪl ˌpɑː.ti/", vi: "Tiệc cocktail", def: "A formal social gathering where drinks and light snacks are served.", ex: "Following the conference, guests are invited to a networking cocktail party.", cloze: "Following the conference, guests are invited to a networking ______." },
+    { u: 11, w: "Attire", pos: "N", ipa: "/əˈtaɪər/", vi: "Trang phục", def: "Clothes worn for a particular occasion.", ex: "The invitation specifies that business formal attire is required for the banquet.", cloze: "The invitation specifies that business formal ______ is required for the banquet." },
+    { u: 11, w: "RSVP", pos: "Abbreviation", ipa: "/ˌɑːr.es.viːˈpiː/", vi: "Vui lòng phản hồi", def: "An abbreviation from French meaning “please reply”, used to ask guests to confirm whether they will attend.", ex: "Please RSVP by Friday so we can finalize the catering numbers.", cloze: "Please ______ by Friday so we can finalize the catering numbers." },
+    { u: 11, w: "Accept", pos: "V", ipa: "/əkˈsept/", vi: "Chấp nhận", def: "To agree to an invitation or offer.", ex: "I am delighted to accept your invitation to the anniversary celebration.", cloze: "I am delighted to ______ your invitation to the anniversary celebration." },
+    { u: 11, w: "Decline", pos: "V", ipa: "/dɪˈklaɪn/", vi: "Từ chối", def: "To politely refuse an invitation or offer.", ex: "Unfortunately, I must decline the invitation due to a prior business trip.", cloze: "Unfortunately, I must ______ the invitation due to a prior business trip." },
+    { u: 11, w: "Reply by date", pos: "Phrase", ipa: "/rɪˈplaɪ baɪ deɪt/", vi: "Hạn phản hồi", def: "The deadline by which someone must respond.", ex: "Make sure to clearly print the reply by date at the bottom of the invitation card.", cloze: "Make sure to clearly print the ______ at the bottom of the invitation card." },
+
+    // UNIT 12: BUSINESS COMMUNICATION (9 items)
+    { u: 12, w: "Social networking site", pos: "N", ipa: "/ˌsəʊ.ʃəl ˈnet.wɜː.kɪŋ saɪt/", vi: "Trang mạng xã hội", def: "A website that allows users to connect and share information with others.", ex: "LinkedIn is a widely used professional social networking site for career growth.", cloze: "LinkedIn is a widely used professional ______ for career growth." },
+    { u: 12, w: "Get fired", pos: "Phrase", ipa: "/ɡet faɪərd/", vi: "Bị sa thải", def: "To lose your job because your employer decides to dismiss you.", ex: "Posting confidential company data online can cause an employee to get fired.", cloze: "Posting confidential company data online can cause an employee to ______." },
+    { u: 12, w: "Internet", pos: "N", ipa: "/ˈɪn.tə.net/", vi: "Mạng Internet", def: "A global network connecting computers and electronic devices.", ex: "A high-speed Internet connection is essential for cloud-based office work.", cloze: "A high-speed ______ connection is essential for cloud-based office work." },
+    { u: 12, w: "Cell phone", pos: "N", ipa: "/ˈsel fəʊn/", vi: "Điện thoại di động", def: "A portable device used to make and receive telephone calls.", ex: "Please switch your cell phone to silent mode before entering the boardroom.", cloze: "Please switch your ______ to silent mode before entering the boardroom." },
+    { u: 12, w: "Video conferencing", pos: "N", ipa: "/ˈvɪd.i.əʊ ˌkɒn.fər.ən.sɪŋ/", vi: "Hội nghị truyền hình", def: "A meeting in which people communicate through live video and audio.", ex: "Video conferencing allows remote teams in different countries to collaborate easily.", cloze: "______ allows remote teams in different countries to collaborate easily." },
+    { u: 12, w: "Social media", pos: "N", ipa: "/ˌsəʊ.ʃəl ˈmiː.di.ə/", vi: "Truyền thông xã hội", def: "Websites and applications that allow users to create and share content.", ex: "Our brand engages with customers daily through social media platforms.", cloze: "Our brand engages with customers daily through ______ platforms." },
+    { u: 12, w: "Function", pos: "N", ipa: "/ˈfʌŋk.ʃən/", vi: "Buổi lễ, sự kiện xã hội", def: "A formal or social event, such as a ceremony or gathering.", ex: "All department managers are expected to attend the charity awards function.", cloze: "All department managers are expected to attend the charity awards ______." },
+    { u: 12, w: "Instant messaging", pos: "N", ipa: "/ˌɪn.stənt ˈmes.ɪ.dʒɪŋ/", vi: "Nhắn tin tức thời", def: "A system that allows people to exchange messages immediately over the Internet.", ex: "Coworkers use instant messaging apps for quick questions instead of long emails.", cloze: "Coworkers use ______ apps for quick questions instead of long emails." },
+    { u: 12, w: "Voice mail", pos: "N", ipa: "/ˈvɔɪs meɪl/", vi: "Thư thoại", def: "A system that records and stores telephone messages.", ex: "She didn't answer her desk phone, so I left a detailed message on her voice mail.", cloze: "She didn't answer her desk phone, so I left a detailed message on her ______." },
+
+    // UNIT 13: MEETINGS (12 items)
+    { u: 13, w: "Call to order", pos: "Phrase", ipa: "/kɔːl tuː ˈɔː.dər/", vi: "Chính thức khai mạc cuộc họp", def: "To officially start a meeting.", ex: "At exactly 9:00 AM, the chairperson banged the gavel to call to order the session.", cloze: "At exactly 9:00 AM, the chairperson spoke up to ______ the session." },
+    { u: 13, w: "Adjourn", pos: "V", ipa: "/əˈdʒɜːn/", vi: "Kết thúc hoặc hoãn cuộc họp", def: "To officially end a meeting or suspend it until a later time.", ex: "With all agenda items covered, the chair moved to adjourn the meeting.", cloze: "With all agenda items covered, the chair moved to ______ the meeting." },
+    { u: 13, w: "Attend", pos: "V", ipa: "/əˈtend/", vi: "Tham dự", def: "To be present at an event or meeting.", ex: "All project leads are required to attend Monday's status briefing.", cloze: "All project leads are required to ______ Monday's status briefing." },
+    { u: 13, w: "Purpose", pos: "N", ipa: "/ˈpɜː.pəs/", vi: "Mục đích", def: "The reason why something is done or exists.", ex: "The main purpose of today's meeting is to finalize the Q4 marketing plan.", cloze: "The main ______ of today's meeting is to finalize the Q4 marketing plan." },
+    { u: 13, w: "Inform", pos: "V", ipa: "/ɪnˈfɔːm/", vi: "Thông báo", def: "To give someone information about something.", ex: "Please inform the team immediately if the meeting room is changed.", cloze: "Please ______ the team immediately if the meeting room is changed." },
+    { u: 13, w: "Commence", pos: "V", ipa: "/kəˈmens/", vi: "Bắt đầu, khởi đầu", def: "To begin or start something.", ex: "The annual shareholders' meeting will commence promptly at 10:00 AM.", cloze: "The annual shareholders' meeting will ______ promptly at 10:00 AM." },
+    { u: 13, w: "Contribute", pos: "V", ipa: "/kənˈtrɪb.juːt/", vi: "Đóng góp", def: "To give ideas, opinions, or assistance to a group.", ex: "Everyone is encouraged to contribute constructive ideas during brainstorming.", cloze: "Everyone is encouraged to ______ constructive ideas during brainstorming." },
+    { u: 13, w: "Courteous", pos: "Adj", ipa: "/ˈkɜː.ti.əs/", vi: "Lịch sự, nhã nhặn", def: "Polite and respectful towards other people.", ex: "Even during heated debates, participants should remain courteous to one another.", cloze: "Even during heated debates, participants should remain ______ to one another." },
+    { u: 13, w: "Interrupt", pos: "V", ipa: "/ˌɪn.təˈrʌpt/", vi: "Ngắt lời, làm gián đoạn", def: "To stop someone while they are speaking.", ex: "It is considered rude to interrupt a colleague before they finish their point.", cloze: "It is considered rude to ______ a colleague before they finish their point." },
+    { u: 13, w: "Chairperson", pos: "N", ipa: "/ˈtʃeəˌpɜː.sən/", vi: "Chủ tọa cuộc họp", def: "A person who leads and controls a meeting.", ex: "The chairperson kept the discussion on schedule and ensured everyone spoke.", cloze: "The ______ kept the discussion on schedule and ensured everyone spoke." },
+    { u: 13, w: "Propose a motion", pos: "Phrase", ipa: "/prəˈpəʊz ə ˈməʊ.ʃən/", vi: "Đề xuất một kiến nghị", def: "To formally suggest an idea or action for a group to consider.", ex: "A board member stood up to propose a motion to increase the training budget.", cloze: "A board member stood up to ______ to increase the training budget." },
+    { u: 13, w: "In advance", pos: "Phrase", ipa: "/ɪn ədˈvɑːns/", vi: "Trước, từ trước", def: "Before a particular time or event.", ex: "The agenda was emailed to all attendees three days in advance.", cloze: "The agenda was emailed to all attendees three days ______." },
+
+    // UNIT 14: CONFERENCE EQUIPMENT (13 items)
+    { u: 14, w: "Provide", pos: "V", ipa: "/prəˈvaɪd/", vi: "Cung cấp", def: "To give someone something they need.", ex: "The hotel will provide bottled water, notepads, and pens for all delegates.", cloze: "The hotel will ______ bottled water, notepads, and pens for all delegates." },
+    { u: 14, w: "Deliver", pos: "V", ipa: "/dɪˈlɪv.ər/", vi: "Giao, chuyển hàng", def: "To take goods or items to a particular place.", ex: "The rental company promised to deliver the audio gear by 8:00 AM.", cloze: "The rental company promised to ______ the audio gear by 8:00 AM." },
+    { u: 14, w: "Set up", pos: "Phrasal verb", ipa: "/set ʌp/", vi: "Lắp đặt, chuẩn bị", def: "To arrange equipment so that it is ready to use.", ex: "Technicians arrived early to set up the microphones and lighting.", cloze: "Technicians arrived early to ______ the microphones and lighting." },
+    { u: 14, w: "Equipment", pos: "N", ipa: "/ɪˈkwɪp.mənt/", vi: "Thiết bị", def: "The tools or machines needed for a particular activity.", ex: "Check all audiovisual equipment before the keynote speaker takes the stage.", cloze: "Check all audiovisual ______ before the keynote speaker takes the stage." },
+    { u: 14, w: "Flipchart", pos: "N", ipa: "/ˈflɪp.tʃɑːt/", vi: "Bảng giấy lật", def: "A large pad of paper attached to a stand, used for writing or presenting ideas.", ex: "The trainer wrote the key takeaways on a flipchart during the workshop.", cloze: "The trainer wrote the key takeaways on a ______ during the workshop." },
+    { u: 14, w: "Laptop", pos: "N", ipa: "/ˈlæp.tɒp/", vi: "Máy tính xách tay", def: "A small portable computer.", ex: "She connected her laptop to the display cable to show her slides.", cloze: "She connected her ______ to the display cable to show her slides." },
+    { u: 14, w: "Projector", pos: "N", ipa: "/prəˈdʒek.tər/", vi: "Máy chiếu", def: "A machine that displays images or videos on a screen.", ex: "Turn off the ceiling lights so the image from the projector looks sharper.", cloze: "Turn off the ceiling lights so the image from the ______ looks sharper." },
+    { u: 14, w: "Screen", pos: "N", ipa: "/skriːn/", vi: "Màn hình, màn chiếu", def: "A flat surface on which images or information are displayed.", ex: "The charts were clearly visible on the large motorized screen at the front.", cloze: "The charts were clearly visible on the large motorized ______ at the front." },
+    { u: 14, w: "Microphone", pos: "N", ipa: "/ˈmaɪ.krə.fəʊn/", vi: "Micro, micrô", def: "A device used to make sounds or voices louder or record them.", ex: "Please speak directly into the microphone so people in the back can hear.", cloze: "Please speak directly into the ______ so people in the back can hear." },
+    { u: 14, w: "Auditorium", pos: "N", ipa: "/ˌɔː.dɪˈtɔː.ri.əm/", vi: "Hội trường, giảng đường", def: "A large room or hall where people gather to watch performances or attend presentations.", ex: "Over 400 employees gathered in the main auditorium for the town hall.", cloze: "Over 400 employees gathered in the main ______ for the town hall." },
+    { u: 14, w: "Portable", pos: "Adj", ipa: "/ˈpɔː.tə.bəl/", vi: "Có thể mang theo, di động", def: "Easy to carry or move from one place to another.", ex: "Our sales reps carry a lightweight, portable projector for client visits.", cloze: "Our sales reps carry a lightweight, ______ projector for client visits." },
+    { u: 14, w: "Deluxe", pos: "Adj", ipa: "/dɪˈlʌks/", vi: "Cao cấp, sang trọng", def: "Of high quality, often more expensive than standard products.", ex: "We booked the deluxe conference package, which includes high-end sound systems.", cloze: "We booked the ______ conference package, which includes high-end sound systems." },
+    { u: 14, w: "Speakers", pos: "N plural", ipa: "/ˈspiː.kərz/", vi: "Loa", def: "Devices that produce sound from an audio system.", ex: "The stereo speakers in the hall delivered crystal-clear audio during the video.", cloze: "The stereo ______ in the hall delivered crystal-clear audio during the video." },
+
+    // UNIT 15: COMPANY ACTIVITIES (14 items)
+    { u: 15, w: "Founding", pos: "N", ipa: "/ˈfaʊn.dɪŋ/", vi: "Sự thành lập", def: "The act or occasion of establishing an organisation or company.", ex: "Since its founding in 1998, the company has grown into a global enterprise.", cloze: "Since its ______ in 1998, the company has grown into a global enterprise." },
+    { u: 15, w: "Set up", pos: "Phrasal verb", ipa: "/set ʌp/", vi: "Thành lập, thiết lập", def: "To establish or start a business or organisation.", ex: "Two former engineers decided to set up their own software consultancy.", cloze: "Two former engineers decided to ______ their own software consultancy." },
+    { u: 15, w: "Import", pos: "V", ipa: "/ɪmˈpɔːt/", vi: "Nhập khẩu", def: "To bring goods or products into a country from abroad.", ex: "We import specialty coffee beans directly from farms in South America.", cloze: "We ______ specialty coffee beans directly from farms in South America." },
+    { u: 15, w: "Manufacture", pos: "V", ipa: "/ˌmæn.jəˈfæk.tʃər/", vi: "Sản xuất, chế tạo", def: "To produce goods, usually using machinery.", ex: "Their automated factories manufacture over 50,000 electronic components daily.", cloze: "Their automated factories ______ over 50,000 electronic components daily." },
+    { u: 15, w: "Expand", pos: "V", ipa: "/ɪkˈspænd/", vi: "Mở rộng", def: "To become larger or increase in size, range, or business activities.", ex: "The retail chain plans to expand into three new Asian markets next year.", cloze: "The retail chain plans to ______ into three new Asian markets next year." },
+    { u: 15, w: "Relocate", pos: "V", ipa: "/ˌriː.ləʊˈkeɪt/", vi: "Di dời, chuyển địa điểm", def: "To move a business or organisation to a different place.", ex: "To reduce rental costs, the firm decided to relocate its headquarters to the suburbs.", cloze: "To reduce rental costs, the firm decided to ______ its headquarters to the suburbs." },
+    { u: 15, w: "Premises", pos: "N plural", ipa: "/ˈprem.ɪ.sɪz/", vi: "Cơ sở, mặt bằng, khuôn viên", def: "The buildings and land occupied or used by a business.", ex: "Our current office premises are too small for our rapidly growing workforce.", cloze: "Our current office ______ are too small for our rapidly growing workforce." },
+    { u: 15, w: "Closure", pos: "N", ipa: "/ˈkləʊ.ʒər/", vi: "Sự đóng cửa", def: "The act of permanently or temporarily stopping business operations.", ex: "Falling demand led to the unfortunate closure of two regional stores.", cloze: "Falling demand led to the unfortunate ______ of two regional stores." },
+    { u: 15, w: "Compete", pos: "V", ipa: "/kəmˈpiːt/", vi: "Cạnh tranh", def: "To try to be more successful than another person or business.", ex: "Small businesses must innovate constantly to compete with large corporations.", cloze: "Small businesses must innovate constantly to ______ with large corporations." },
+    { u: 15, w: "Maintain a foothold", pos: "Phrase", ipa: "/meɪnˈteɪn ə ˈfʊt.həʊld/", vi: "Duy trì vị thế", def: "To keep an established position in a market or industry.", ex: "Despite fierce rivalry, we managed to maintain a foothold in the European market.", cloze: "Despite fierce rivalry, we managed to ______ in the European market." },
+    { u: 15, w: "Diversify", pos: "V", ipa: "/daɪˈvɜː.sɪ.faɪ/", vi: "Đa dạng hóa", def: "To develop a wider range of products, services, or business activities.", ex: "The company decided to diversify its product line by adding smart home devices.", cloze: "The company decided to ______ its product line by adding smart home devices." },
+    { u: 15, w: "Cut back", pos: "Phrasal verb", ipa: "/kʌt bæk/", vi: "Cắt giảm", def: "To reduce the amount of money, time, or resources used.", ex: "During the economic downturn, management had to cut back on travel expenses.", cloze: "During the economic downturn, management had to ______ on travel expenses." },
+    { u: 15, w: "Seek out", pos: "Phrasal verb", ipa: "/siːk aʊt/", vi: "Tìm kiếm, tìm ra", def: "To search for and find someone or something.", ex: "Our business development team actively works to seek out new overseas partners.", cloze: "Our business development team actively works to ______ new overseas partners." },
+    { u: 15, w: "Go from strength to strength", pos: "Idiom", ipa: "/ɡəʊ frɒm streŋθ tuː streŋθ/", vi: "Ngày càng phát triển mạnh mẽ", def: "To become increasingly successful.", ex: "Since launching its online platform, the business has continued to go from strength to strength.", cloze: "Since launching its online platform, the business has continued to ______." },
+
+    // UNIT 16: ADMINISTRATIVE ASSISTANT (14 items)
+    { u: 16, w: "K", pos: "Abbreviation", ipa: "/keɪ/", vi: "Nghìn", def: "An abbreviation meaning one thousand, often used when referring to salaries or amounts of money.", ex: "The starting salary for this administrative position is $45K per year.", cloze: "The starting salary for this administrative position is $45______ per year." },
+    { u: 16, w: "p.a. (per annum)", pos: "Abbreviation", ipa: "/ˌpɜːr ˈæn.əm/", vi: "Mỗi năm, hằng năm", def: "An abbreviation meaning each year.", ex: "The job advertisement offers a competitive compensation package of $50,000 p.a. (per annum).", cloze: "The job advertisement offers a competitive salary of $50,000 ______." },
+    { u: 16, w: "Approx. (approximately)", pos: "Abbreviation", ipa: "/əˈprɒk.sɪ.mət.li/", vi: "Xấp xỉ, khoảng", def: "An abbreviation meaning about or nearly.", ex: "The office is located approx. (approximately) ten minutes from the central station.", cloze: "The office is located ______ ten minutes from the central station." },
+    { u: 16, w: "Essential", pos: "Adj", ipa: "/ɪˈsen.ʃəl/", vi: "Cần thiết, thiết yếu", def: "Completely necessary or extremely important.", ex: "Strong organizational and communication skills are essential for this role.", cloze: "Strong organizational and communication skills are ______ for this role." },
+    { u: 16, w: "w.p.m. (words per minute)", pos: "Abbreviation", ipa: "/ˌdʌb.əl.juː.piːˈem/", vi: "Số từ mỗi phút", def: "An abbreviation used to measure typing speed.", ex: "Candidates must have a minimum typing speed of 65 w.p.m. (words per minute).", cloze: "Candidates must have a minimum typing speed of 65 ______." },
+    { u: 16, w: "IT (Information Technology)", pos: "Abbreviation", ipa: "/ˌaɪˈtiː/", vi: "Công nghệ thông tin", def: "An abbreviation referring to computer systems and technology.", ex: "Contact the IT (Information Technology) helpdesk if you cannot log into your email.", cloze: "Contact the ______ helpdesk if you cannot log into your email." },
+    { u: 16, w: "esp. (especially)", pos: "Abbreviation", ipa: "/ɪˈspeʃ.əl.i/", vi: "Đặc biệt là", def: "An abbreviation used to emphasise something important.", ex: "Proficiency in spreadsheet software, esp. (especially) Excel, is required.", cloze: "Proficiency in spreadsheet software, ______ Excel, is required." },
+    { u: 16, w: "Desirable", pos: "Adj", ipa: "/dɪˈzaɪə.rə.bəl/", vi: "Đáng mong muốn, có lợi thế", def: "Wanted or considered useful, but not absolutely necessary.", ex: "Fluency in a second language is not mandatory, though it is highly desirable.", cloze: "Fluency in a second language is not mandatory, though it is highly ______." },
+    { u: 16, w: "Yrs (years)", pos: "Abbreviation", ipa: "/jɪəz/", vi: "Năm", def: "An abbreviation for years.", ex: "The job posting requires at least 2+ yrs (years) of office administration background.", cloze: "The job posting requires at least 2+ ______ of office administration background." },
+    { u: 16, w: "Exp. (experience)", pos: "Abbreviation", ipa: "/ɪkˈspɪə.ri.əns/", vi: "Kinh nghiệm", def: "Knowledge or skills gained through doing something.", ex: "Prior exp. (experience) working in a fast-paced corporate environment is preferred.", cloze: "Prior ______ working in a fast-paced corporate environment is preferred." },
+    { u: 16, w: "Attention to detail", pos: "Phrase", ipa: "/əˈten.ʃən tuː ˈdiː.teɪl/", vi: "Sự chú ý đến từng chi tiết", def: "The ability to notice and check small details carefully.", ex: "Proofreading legal contracts requires exceptional attention to detail.", cloze: "Proofreading legal contracts requires exceptional ______." },
+    { u: 16, w: "Initiative", pos: "N", ipa: "/ɪˈnɪʃ.ə.tɪv/", vi: "Tính chủ động, sáng kiến", def: "The ability to act independently without waiting for instructions.", ex: "We value staff who show initiative and solve problems proactively.", cloze: "We value staff who show ______ and solve problems proactively." },
+    { u: 16, w: "Beneficial", pos: "Adj", ipa: "/ˌben.ɪˈfɪʃ.əl/", vi: "Có lợi, có ích", def: "Having a positive effect or providing an advantage.", ex: "Familiarity with accounting software would be beneficial for this position.", cloze: "Familiarity with accounting software would be ______ for this position." },
+    { u: 16, w: "Cover letter", pos: "N phrase", ipa: "/ˈkʌv.ər ˌlet.ər/", vi: "Thư xin việc, thư ứng tuyển", def: "A letter sent with a CV to explain why an applicant is suitable for a job.", ex: "Please submit both your updated resume and a tailored cover letter by Friday.", cloze: "Please submit both your updated resume and a tailored ______ by Friday." }
+];
+
+// Normalize Database with unique IDs
+const VOCAB_DB = RAW_VOCAB_DATA.map((item, idx) => {
+    const unitInfo = UNITS_META.find(m => m.unit === item.u);
+    const slug = item.w.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '');
+    return {
+        id: `u${item.u}_${idx}_${slug}`,
+        unit: item.u,
+        unitTitle: unitInfo.title,
+        unitViTitle: unitInfo.viTitle,
+        word: item.w,
+        pos: item.pos,
+        ipa: item.ipa,
+        vietnamese: item.vi,
+        definition: item.def,
+        example: item.ex,
+        cloze: item.cloze
+    };
+});
+
+/**
+ * ============================================================================
+ * STATE MANAGEMENT & LOCALSTORAGE PERSISTENCE
+ * ============================================================================
+ */
+const STORAGE_KEY = 'office_english_mastery_v1';
+
+const defaultState = {
+    wordStatus: {},       // { [id]: 'known' | 'review' | 'viewed' }
+    mistakes: {},         // { [id]: { count: number, lastWrong: string, type: string } }
+    stats: {
+        totalAnswered: 0,
+        totalCorrect: 0
+    },
+    testHistory: [],      // Array of past test summaries
+    lastUnit: 1,
+    darkMode: false
+};
+
+let appState = loadState();
+
+function loadState() {
+    try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return JSON.parse(JSON.stringify(defaultState));
+        const parsed = JSON.parse(raw);
+        return {
+            ...defaultState,
+            ...parsed,
+            stats: { ...defaultState.stats, ...(parsed.stats || {}) }
+        };
+    } catch (e) {
+        console.error("Failed to load state:", e);
+        return JSON.parse(JSON.stringify(defaultState));
+    }
+}
+
+function saveState() {
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+        updateSidebarBadges();
+    } catch (e) {
+        console.error("Failed to save state:", e);
+    }
+}
+
+// Runtime session states
+let currentView = 'dashboard';
+let sessionState = {
+    learn: { unit: 1, index: 0, shuffled: false, order: [], showVi: true, showDef: true, showEx: true },
+    flashcards: { unit: 'all', index: 0, flipped: false, direction: 'en_vi', onlyDifficult: false, list: [] },
+    quiz: {
+        mode: 'ex_def_to_word',
+        unit: 'all',
+        countOption: '20',
+        active: false,
+        questions: [],
+        currentIndex: 0,
+        answered: false,
+        selectedOption: null,
+        score: 0
+    },
+    test: {
+        active: false,
+        finished: false,
+        selectedUnits: [1],
+        countOption: '20',
+        useTimer: true,
+        timerSeconds: 0,
+        timerInterval: null,
+        questions: [],
+        currentIndex: 0,
+        userAnswers: {}, // { [qIndex]: chosenOptionIndex }
+        flagged: {}      // { [qIndex]: boolean }
+    }
+};
+
+/**
+ * ============================================================================
+ * HELPER FUNCTIONS (AUDIO, SHUFFLE, MODAL, TOAST, DISTRACTORS)
+ * ============================================================================
+ */
+function speakWord(text) {
+    if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        // Clean parenthetical expansions for cleaner TTS
+        const cleanText = text.replace(/\(.*?\)/g, '').trim();
+        const utterance = new SpeechSynthesisUtterance(cleanText);
+        utterance.lang = 'en-US';
+        utterance.rate = 0.92;
+        window.speechSynthesis.speak(utterance);
+    } else {
+        showToast("Trình duyệt không hỗ trợ phát âm.", "error");
+    }
+}
+
+function shuffleArray(arr) {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+}
+
+function showToast(msg, type = "success") {
+    const toast = document.getElementById('toast');
+    const text = document.getElementById('toastText');
+    const icon = document.getElementById('toastIcon');
+    text.textContent = msg;
+    icon.className = type === "error"
+        ? "fas fa-exclamation-circle text-rose-400"
+        : "fas fa-check-circle text-emerald-400";
+    toast.classList.remove('translate-y-20', 'opacity-0');
+    setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+    }, 2400);
+}
+
+function showConfirmModal(title, message, onConfirm) {
+    const modal = document.getElementById('customModal');
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalMessage').textContent = message;
+    const actions = document.getElementById('modalActions');
+    actions.innerHTML = `
+        <button id="modalCancelBtn" class="px-4 py-2 rounded-xl text-sm font-medium bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200">Hủy</button>
+        <button id="modalConfirmBtn" class="px-4 py-2 rounded-xl text-sm font-medium bg-rose-500 text-white hover:bg-rose-600 shadow-xs">Xác nhận</button>
+    `;
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+
+    document.getElementById('modalCancelBtn').onclick = () => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+    };
+    document.getElementById('modalConfirmBtn').onclick = () => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        onConfirm();
+    };
+}
+
+function escapeHTML(str) {
+    return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+}
+
+/**
+ * Generates smart distractors from VOCAB_DB prioritizing same POS or same Unit,
+ * avoiding duplicate words or duplicate definitions.
+ */
+function getSmartDistractors(targetItem, count = 3) {
+    const targetWordLower = targetItem.word.toLowerCase();
+    const targetDefLower = targetItem.definition.toLowerCase();
+    const targetViLower = targetItem.vietnamese.toLowerCase();
+
+    // Filter out exact same word/definition/meaning
+    const candidates = VOCAB_DB.filter(item =>
+        item.id !== targetItem.id &&
+        item.word.toLowerCase() !== targetWordLower &&
+        item.definition.toLowerCase() !== targetDefLower &&
+        item.vietnamese.toLowerCase() !== targetViLower
+    );
+
+    // Tier 1: Same POS and Same Unit
+    const tier1 = shuffleArray(candidates.filter(c => c.pos === targetItem.pos && c.unit === targetItem.unit));
+    // Tier 2: Same POS across all units
+    const tier2 = shuffleArray(candidates.filter(c => c.pos === targetItem.pos && c.unit !== targetItem.unit));
+    // Tier 3: Same Unit different POS
+    const tier3 = shuffleArray(candidates.filter(c => c.pos !== targetItem.pos && c.unit === targetItem.unit));
+    // Tier 4: Anything else
+    const tier4 = shuffleArray(candidates);
+
+    const pool = [...tier1, ...tier2, ...tier3, ...tier4];
+    const selected = [];
+    const seenWords = new Set([targetWordLower]);
+    const seenDefs = new Set([targetDefLower]);
+    const seenVis = new Set([targetViLower]);
+
+    for (const item of pool) {
+        const wL = item.word.toLowerCase();
+        const dL = item.definition.toLowerCase();
+        const vL = item.vietnamese.toLowerCase();
+        if (!seenWords.has(wL) && !seenDefs.has(dL) && !seenVis.has(vL)) {
+            selected.push(item);
+            seenWords.add(wL);
+            seenDefs.add(dL);
+            seenVis.add(vL);
+            if (selected.length === count) break;
+        }
+    }
+    return selected;
+}
+
+function buildQuestionObject(item, qType) {
+    const distractors = getSmartDistractors(item, 3);
+    const allItems = shuffleArray([item, ...distractors]);
+    const correctIndex = allItems.findIndex(x => x.id === item.id);
+
+    let prompt = "";
+    let subPrompt = "";
+    let options = [];
+
+    if (qType === 'ex_def_to_word') {
+        prompt = `"${item.definition}"`;
+        subPrompt = `Choose the vocabulary word/phrase that matches this English definition (${item.pos}):`;
+        options = allItems.map(x => x.word);
+    } else if (qType === 'ex_word_to_def') {
+        prompt = item.word;
+        subPrompt = `Select the accurate English definition for this term (${item.pos}):`;
+        options = allItems.map(x => x.definition);
+    } else if (qType === 'ex_context') {
+        prompt = item.cloze;
+        subPrompt = `Complete the office sentence with the most appropriate word/phrase:`;
+        options = allItems.map(x => x.word);
+    } else if (qType === 'ex_vi_to_en') {
+        prompt = item.vietnamese;
+        subPrompt = `Select the English vocabulary corresponding to this Vietnamese meaning (${item.pos}):`;
+        options = allItems.map(x => x.word);
+    }
+
+    return {
+        vocabId: item.id,
+        item: item,
+        qType: qType,
+        prompt,
+        subPrompt,
+        options,
+        correctIndex
+    };
+}
+
+function recordAnswer(vocabItem, qType, isCorrect, chosenText) {
+    appState.stats.totalAnswered += 1;
+    if (isCorrect) {
+        appState.stats.totalCorrect += 1;
+        if (!appState.wordStatus[vocabItem.id]) {
+            appState.wordStatus[vocabItem.id] = 'viewed';
+        }
+    } else {
+        appState.wordStatus[vocabItem.id] = 'review';
+        const prev = appState.mistakes[vocabItem.id] || { count: 0 };
+        appState.mistakes[vocabItem.id] = {
+            count: prev.count + 1,
+            lastWrong: chosenText,
+            type: qType,
+            timestamp: Date.now()
+        };
+    }
+    saveState();
+}
+
+/**
+ * ============================================================================
+ * NAVIGATION & THEME SETUP
+ * ============================================================================
+ */
+function applyTheme() {
+    const html = document.documentElement;
+    const label = document.getElementById('themeLabel');
+    if (appState.darkMode) {
+        html.classList.add('dark');
+        if (label) label.textContent = 'Light Mode';
+    } else {
+        html.classList.remove('dark');
+        if (label) label.textContent = 'Dark Mode';
+    }
+}
+
+function toggleDarkMode() {
+    appState.darkMode = !appState.darkMode;
+    applyTheme();
+    saveState();
+}
+
+function updateSidebarBadges() {
+    const badge = document.getElementById('sidebarMistakeBadge');
+    if (badge) {
+        const count = Object.keys(appState.mistakes).length;
+        badge.textContent = count;
+    }
+}
+
+function navigateTo(view, params = {}) {
+    // Stop test timer if leaving test view while not active
+    if (currentView === 'test' && view !== 'test' && sessionState.test.timerInterval) {
+        clearInterval(sessionState.test.timerInterval);
+    }
+
+    currentView = view;
+
+    // Close mobile sidebar
+    document.getElementById('sidebar').classList.add('-translate-x-full');
+    document.getElementById('sidebarOverlay').classList.add('hidden');
+
+    // Update active nav styling
+    document.querySelectorAll('.nav-btn').forEach(btn => {
+        const isTarget = btn.getAttribute('data-view') === view;
+        if (isTarget) {
+            btn.className = "nav-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-pastelBlue-100/80 text-pastelBlue-600 dark:bg-slate-700 dark:text-pastelBlue-300 shadow-2xs";
+        } else {
+            btn.className = "nav-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700/50 transition-all";
+        }
+    });
+
+    // Handle view-specific entry parameters
+    if (view === 'learn') {
+        const targetUnit = params.unit || appState.lastUnit || 1;
+        initLearnSession(targetUnit, false);
+    } else if (view === 'flashcards') {
+        const targetUnit = params.unit !== undefined ? params.unit : sessionState.flashcards.unit;
+        initFlashcardSession(targetUnit);
+    } else if (['ex_def_to_word', 'ex_word_to_def', 'ex_context', 'ex_vi_to_en'].includes(view)) {
+        sessionState.quiz.mode = view;
+        if (params.unit !== undefined) {
+            sessionState.quiz.unit = String(params.unit);
+            startQuizSession();
+            return;
+        } else {
+            sessionState.quiz.active = false;
+        }
+    }
+
+    renderCurrentView();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/**
+ * ============================================================================
+ * VIEW RENDERERS
+ * ============================================================================
+ */
+function renderCurrentView() {
+    const container = document.getElementById('appContainer');
+    switch (currentView) {
+        case 'dashboard':
+            container.innerHTML = renderDashboard();
+            break;
+        case 'units':
+            container.innerHTML = renderUnitsDirectory();
+            break;
+        case 'learn':
+            container.innerHTML = renderLearnView();
+            break;
+        case 'flashcards':
+            container.innerHTML = renderFlashcardsView();
+            break;
+        case 'ex_def_to_word':
+        case 'ex_word_to_def':
+        case 'ex_context':
+        case 'ex_vi_to_en':
+            container.innerHTML = renderExerciseView();
+            break;
+        case 'mistakes':
+            container.innerHTML = renderMistakesView();
+            break;
+        case 'test':
+            container.innerHTML = renderTestView();
+            break;
+        case 'progress':
+            container.innerHTML = renderProgressView();
+            break;
+        default:
+            container.innerHTML = renderDashboard();
+    }
+}
+
+/* -------------------- 1. DASHBOARD VIEW -------------------- */
+function renderDashboard() {
+    const totalWords = VOCAB_DB.length;
+    let knownCount = 0;
+    let reviewCount = 0;
+    let learnedCount = 0;
+
+    VOCAB_DB.forEach(item => {
+        const st = appState.wordStatus[item.id];
+        if (st === 'known') {
+            knownCount++;
+            learnedCount++;
+        } else if (st === 'review') {
+            reviewCount++;
+            learnedCount++;
+        } else if (st === 'viewed') {
+            learnedCount++;
+        }
+    });
+
+    const unlearnedCount = totalWords - learnedCount;
+    const accuracy = appState.stats.totalAnswered > 0
+        ? Math.round((appState.stats.totalCorrect / appState.stats.totalAnswered) * 100)
+        : 0;
+    const lastUnitMeta = UNITS_META.find(u => u.unit === appState.lastUnit) || UNITS_META[0];
+
+    const unitCardsHTML = UNITS_META.map(u => {
+        const uWords = VOCAB_DB.filter(w => w.unit === u.unit);
+        const uLearned = uWords.filter(w => appState.wordStatus[w.id]).length;
+        const uKnown = uWords.filter(w => appState.wordStatus[w.id] === 'known').length;
+        const pct = Math.round((uLearned / uWords.length) * 100);
+
+        return `
+            <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 border border-slate-200/80 dark:border-slate-700 shadow-xs hover:shadow-md transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-pastelBlue-100 text-pastelBlue-600 dark:bg-pastelBlue-600/20 dark:text-pastelBlue-300">
+                            UNIT ${u.unit}
+                        </span>
+                        <span class="text-xs font-medium text-slate-500 dark:text-slate-400">
+                            ${uLearned}/${uWords.length} từ (${uKnown} thuộc)
+                        </span>
+                    </div>
+                    <h3 class="font-bold text-slate-800 dark:text-white text-base leading-snug">${u.title}</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mb-3">${u.viTitle}</p>
+                </div>
+                <div>
+                    <div class="w-full bg-slate-100 dark:bg-slate-700 h-2 rounded-full overflow-hidden mb-3">
+                        <div class="bg-gradient-to-r from-pastelBlue-400 to-pastelOrange-400 h-full rounded-full transition-all duration-500" style="width: ${pct}%"></div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <button onclick="navigateTo('learn', {unit: ${u.unit}})" class="py-2 px-3 rounded-xl text-xs font-semibold bg-pastelBlue-500 hover:bg-pastelBlue-600 text-white transition-colors flex items-center justify-center gap-1.5">
+                            <i class="fas fa-book-open"></i> Start Learning
+                        </button>
+                        <button onclick="navigateTo('ex_def_to_word', {unit: ${u.unit}})" class="py-2 px-3 rounded-xl text-xs font-semibold bg-pastelOrange-100 hover:bg-pastelOrange-200 text-pastelOrange-600 dark:bg-pastelOrange-500/20 dark:text-pastelOrange-300 transition-colors flex items-center justify-center gap-1.5">
+                            <i class="fas fa-bolt"></i> Practice
+                        </button>
+                    </div>
+                </div>
+            </div>
+        `;
+    }).join('');
+
+    return `
+        <div class="space-y-6">
+            <!-- Hero Welcome & Continue Banner -->
+            <div class="rounded-3xl bg-gradient-to-r from-pastelBlue-100 via-white to-pastelOrange-100 dark:from-slate-800 dark:via-slate-800 dark:to-slate-800 border border-pastelBlue-200/70 dark:border-slate-700 p-6 sm:p-8 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/80 dark:bg-slate-700 text-xs font-semibold text-pastelBlue-600 dark:text-pastelBlue-300 shadow-2xs">
+                        <i class="fas fa-graduation-cap"></i> Complete 16-Unit Curriculum (${totalWords} Words)
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-800 dark:text-white tracking-tight">
+                        Chinh phục Từ vựng Tiếng Anh Văn phòng
+                    </h2>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Hệ thống luyện tập toàn diện bao gồm Flashcards, Trắc nghiệm định nghĩa tiếng Anh, Ngữ cảnh thực tế và Đề thi tổng hợp cho toàn bộ 16 Units.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row md:flex-col gap-3 w-full md:w-auto shrink-0">
+                    <button onclick="navigateTo('learn', {unit: ${appState.lastUnit}})" class="px-5 py-3.5 rounded-2xl bg-pastelBlue-500 hover:bg-pastelBlue-600 text-white font-semibold text-sm shadow-md shadow-pastelBlue-500/20 transition-all flex items-center justify-center gap-2">
+                        <i class="fas fa-play-circle text-base"></i>
+                        <span>Continue Learning: Unit ${lastUnitMeta.unit}</span>
+                    </button>
+                    <button onclick="navigateTo('test')" class="px-5 py-3 rounded-2xl bg-pastelOrange-500 hover:bg-pastelOrange-600 text-white font-semibold text-sm shadow-md shadow-pastelOrange-500/20 transition-all flex items-center justify-center gap-2">
+                        <i class="fas fa-stopwatch"></i>
+                        <span>Start Mock Test</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Key Metrics Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-3 sm:gap-4">
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200/80 dark:border-slate-700">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-medium text-slate-500 dark:text-slate-400">Tổng số Units & Từ</span>
+                        <span class="w-8 h-8 rounded-xl bg-pastelBlue-50 dark:bg-slate-700 text-pastelBlue-500 flex items-center justify-center text-sm"><i class="fas fa-database"></i></span>
+                    </div>
+                    <div class="text-2xl font-extrabold text-slate-800 dark:text-white">16 <span class="text-sm font-normal text-slate-400">Units</span></div>
+                    <div class="text-xs text-pastelBlue-600 dark:text-pastelBlue-300 font-medium mt-1">${totalWords} từ vựng chuẩn</div>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200/80 dark:border-slate-700">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-medium text-slate-500 dark:text-slate-400">Đã học / Chưa học</span>
+                        <span class="w-8 h-8 rounded-xl bg-pastelOrange-50 dark:bg-slate-700 text-pastelOrange-500 flex items-center justify-center text-sm"><i class="fas fa-book-reader"></i></span>
+                    </div>
+                    <div class="text-2xl font-extrabold text-slate-800 dark:text-white">${learnedCount} <span class="text-sm font-normal text-slate-400">/ ${unlearnedCount}</span></div>
+                    <div class="text-xs text-slate-500 mt-1">Đã xem qua ${Math.round((learnedCount/totalWords)*100)}%</div>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200/80 dark:border-slate-700">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-medium text-slate-500 dark:text-slate-400">Đã ghi nhớ / Cần ôn</span>
+                        <span class="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-slate-700 text-emerald-500 flex items-center justify-center text-sm"><i class="fas fa-check-double"></i></span>
+                    </div>
+                    <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">${knownCount} <span class="text-sm font-normal text-rose-500">/ ${reviewCount}</span></div>
+                    <div class="text-xs text-slate-500 mt-1">${knownCount} Known • ${reviewCount} Need Review</div>
+                </div>
+
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200/80 dark:border-slate-700">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-medium text-slate-500 dark:text-slate-400">Độ chính xác bài tập</span>
+                        <span class="w-8 h-8 rounded-xl bg-indigo-50 dark:bg-slate-700 text-indigo-500 flex items-center justify-center text-sm"><i class="fas fa-bullseye"></i></span>
+                    </div>
+                    <div class="text-2xl font-extrabold text-slate-800 dark:text-white">${accuracy}%</div>
+                    <div class="text-xs text-slate-500 mt-1">${appState.stats.totalCorrect}/${appState.stats.totalAnswered} câu đúng</div>
+                </div>
+            </div>
+
+            <!-- Visual Progress Chart across 16 Units -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-700">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <div>
+                        <h3 class="font-bold text-slate-800 dark:text-white">Biểu đồ tiến độ 16 Units</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Tỷ lệ từ đã thuộc (Known) và đã học theo từng Unit</p>
+                    </div>
+                    <div class="flex items-center gap-4 text-xs">
+                        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-xs bg-pastelBlue-500 inline-block"></span> Đã thuộc</span>
+                        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-xs bg-pastelOrange-300 inline-block"></span> Đang ôn/Đã xem</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-8 sm:grid-cols-16 gap-2 items-end h-36 pt-4 px-1">
+                    ${UNITS_META.map(u => {
+                        const uWords = VOCAB_DB.filter(w => w.unit === u.unit);
+                        const known = uWords.filter(w => appState.wordStatus[w.id] === 'known').length;
+                        const other = uWords.filter(w => appState.wordStatus[w.id] && appState.wordStatus[w.id] !== 'known').length;
+                        const knownH = Math.round((known / uWords.length) * 100);
+                        const otherH = Math.round((other / uWords.length) * 100);
+                        return `
+                            <div class="flex flex-col items-center h-full justify-end group cursor-pointer" onclick="navigateTo('learn', {unit: ${u.unit}})" title="Unit ${u.unit}: ${u.title} (${known}/${uWords.length} thuộc)">
+                                <div class="w-full max-w-[26px] bg-slate-100 dark:bg-slate-700 rounded-t-lg h-28 flex flex-col justify-end overflow-hidden">
+                                    <div class="bg-pastelOrange-300 w-full transition-all" style="height: ${otherH}%"></div>
+                                    <div class="bg-pastelBlue-500 w-full transition-all" style="height: ${knownH}%"></div>
+                                </div>
+                                <span class="text-[10px] font-semibold text-slate-500 dark:text-slate-400 mt-1.5 group-hover:text-pastelBlue-500">U${u.unit}</span>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            </div>
+
+            <!-- Quick Priority Practice Modes -->
+            <div>
+                <h3 class="font-bold text-slate-800 dark:text-white mb-3 flex items-center gap-2">
+                    <i class="fas fa-star text-pastelOrange-400"></i> Chế độ ôn thi trọng tâm
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <button onclick="navigateTo('ex_def_to_word')" class="text-left p-4 rounded-2xl bg-pastelBlue-50/80 dark:bg-slate-800 border border-pastelBlue-200 dark:border-slate-700 hover:border-pastelBlue-400 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-pastelBlue-500 text-white flex items-center justify-center mb-3">
+                            <i class="fas fa-spell-check"></i>
+                        </div>
+                        <div class="font-bold text-slate-800 dark:text-white text-sm">1. Choose the Vocabulary</div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Đọc định nghĩa tiếng Anh → Chọn từ vựng tương ứng.</p>
+                    </button>
+
+                    <button onclick="navigateTo('ex_word_to_def')" class="text-left p-4 rounded-2xl bg-pastelOrange-50/80 dark:bg-slate-800 border border-pastelOrange-200 dark:border-slate-700 hover:border-pastelOrange-400 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-pastelOrange-500 text-white flex items-center justify-center mb-3">
+                            <i class="fas fa-align-left"></i>
+                        </div>
+                        <div class="font-bold text-slate-800 dark:text-white text-sm">2. Choose the Definition</div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Đọc từ vựng → Chọn đúng định nghĩa tiếng Anh (Dạng thi Matching).</p>
+                    </button>
+
+                    <button onclick="navigateTo('ex_context')" class="text-left p-4 rounded-2xl bg-emerald-50/70 dark:bg-slate-800 border border-emerald-200 dark:border-slate-700 hover:border-emerald-400 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500 text-white flex items-center justify-center mb-3">
+                            <i class="fas fa-pen-nib"></i>
+                        </div>
+                        <div class="font-bold text-slate-800 dark:text-white text-sm">3. Vocabulary in Context</div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Điền từ vựng chính xác vào ngữ cảnh giao tiếp văn phòng.</p>
+                    </button>
+                </div>
+            </div>
+
+            <!-- All 16 Units List -->
+            <div>
+                <div class="flex items-center justify-between mb-3">
+                    <h3 class="font-bold text-slate-800 dark:text-white text-lg">Danh sách Unit 1–16</h3>
+                    <span class="text-xs text-slate-500">Chọn Unit để học hoặc luyện tập</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                    ${unitCardsHTML}
+                </div>
+            </div>
+        </div>
+    `;
+}
+
+/* -------------------- 2. UNITS DIRECTORY VIEW -------------------- */
+function renderUnitsDirectory() {
+    return `
+        <div class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-2xl font-extrabold text-slate-800 dark:text-white">Tất cả 16 Units</h2>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Tổng cộng ${VOCAB_DB.length} từ vựng & cụm từ chuyên ngành Office English</p>
+                </div>
+                <div class="flex gap-2">
+                    <button onclick="navigateTo('flashcards', {unit: 'all'})" class="px-4 py-2.5 rounded-xl bg-pastelOrange-500 text-white text-xs font-semibold hover:bg-pastelOrange-600 transition-colors">
+                        <i class="fas fa-clone mr-1"></i> Flashcards All Units
+                    </button>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                ${UNITS_META.map(u => {
+                    const words = VOCAB_DB.filter(w => w.unit === u.unit);
+                    const known = words.filter(w => appState.wordStatus[w.id] === 'known').length;
+                    return `
+                        <div class="bg-white dark:bg-slate-800 rounded-2xl p-5 border border-slate-200 dark:border-slate-700 shadow-2xs">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-100 dark:border-slate-700">
+                                <div>
+                                    <div class="flex items-center gap-2.5">
+                                        <span class="px-3 py-1 rounded-lg bg-pastelBlue-500 text-white text-xs font-bold">UNIT ${u.unit}</span>
+                                        <h3 class="text-lg font-bold text-slate-800 dark:text-white">${u.title}</h3>
+                                        <span class="text-xs px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 font-medium">${words.length} từ</span>
+                                    </div>
+                                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">${u.viTitle} • Đã ghi nhớ: <strong class="text-emerald-600 dark:text-emerald-400">${known}/${words.length}</strong></p>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <button onclick="navigateTo('learn', {unit: ${u.unit}})" class="px-3.5 py-2 rounded-xl bg-pastelBlue-500 hover:bg-pastelBlue-600 text-white text-xs font-semibold">
+                                        <i class="fas fa-book-open mr-1"></i> Learn
+                                    </button>
+                                    <button onclick="navigateTo('flashcards', {unit: ${u.unit}})" class="px-3.5 py-2 rounded-xl bg-pastelOrange-500 hover:bg-pastelOrange-600 text-white text-xs font-semibold">
+                                        <i class="fas fa-clone mr-1"></i> Flashcards
+                                    </button>
+                                    <button onclick="navigateTo('ex_def_to_word', {unit: ${u.unit}})" class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 text-slate-700 dark:text-slate-200 text-xs font-semibold">
+                                        <i class="fas fa-tasks mr-1"></i> Quiz
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="pt-3 flex flex-wrap gap-1.5">
+                                ${words.map(w => {
+                                    const st = appState.wordStatus[w.id];
+                                    let pillCls = "bg-slate-50 dark:bg-slate-700/60 text-slate-600 dark:text-slate-300 border-slate-200/70 dark:border-slate-600";
+                                    if (st === 'known') pillCls = "bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800";
+                                    if (st === 'review') pillCls = "bg-rose-50 dark:bg-rose-900/30 text-rose-700 dark:text-rose-300 border-rose-200 dark:border-rose-800";
+                                    return `<span class="text-xs px-2.5 py-1 rounded-lg border ${pillCls}">${escapeHTML(w.word)}</span>`;
+                                }).join('')}
+                            </div>
+                        </div>
+                    `;
+                }).join('')}
+            </div>
+        </div>
+    `;
+}
+
+/* -------------------- 3. LEARN VOCABULARY VIEW -------------------- */
+function initLearnSession(unitNum, shuffle = false) {
+    const unitWords = VOCAB_DB.filter(w => w.unit === Number(unitNum));
+    sessionState.learn.unit = Number(unitNum);
+    sessionState.learn.shuffled = shuffle;
+    sessionState.learn.order = shuffle ? shuffleArray(unitWords) : unitWords;
+    sessionState.learn.index = 0;
+
+    appState.lastUnit = Number(unitNum);
+    if (sessionState.learn.order.length > 0) {
+        const firstId = sessionState.learn.order[0].id;
+        if (!appState.wordStatus[firstId]) {
+            appState.wordStatus[firstId] = 'viewed';
+        }
+    }
+    saveState();
+}
+
+function learnSetIndex(newIdx) {
+    const list = sessionState.learn.order;
+    if (newIdx < 0 || newIdx >= list.length) return;
+    sessionState.learn.index = newIdx;
+    const item = list[newIdx];
+    if (!appState.wordStatus[item.id]) {
+        appState.wordStatus[item.id] = 'viewed';
+        saveState();
+    }
+    renderCurrentView();
+}
+
+function learnMarkStatus(status) {
+    const item = sessionState.learn.order[sessionState.learn.index];
+    if (!item) return;
+    appState.wordStatus[item.id] = status;
+    saveState();
+    showToast(status === 'known' ? `Đã đánh dấu thuộc: "${item.word}"` : `Đã thêm vào danh sách cần ôn: "${item.word}"`);
+    if (sessionState.learn.index < sessionState.learn.order.length - 1) {
+        learnSetIndex(sessionState.learn.index + 1);
+    } else {
+        renderCurrentView();
+    }
+}
+
+function learnReverseOrder() {
+    sessionState.learn.order.reverse();
+    sessionState.learn.index = 0;
+    renderCurrentView();
+}
+
+function toggleLearnVisibility(field) {
+    sessionState.learn[field] = !sessionState.learn[field];
+    renderCurrentView();
+}
+
+function renderLearnView() {
+    const st = sessionState.learn;
+    if (!st.order || st.order.length === 0) {
+        initLearnSession(st.unit || 1, false);
+    }
+    const list = st.order;
+    const current = list[st.index];
+    const wordStatus = appState.wordStatus[current.id] || 'unlearned';
+    const unitMeta = UNITS_META.find(u => u.unit === st.unit);
+
+    return `
+        <div class="max-w-4xl mx-auto space-y-5">
+            <!-- Top Controls Bar -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 border border-slate-200 dark:border-slate-700 flex flex-col md:flex-row md:items-center justify-between gap-3">
+                <div class="flex items-center gap-3 flex-wrap">
+                    <select onchange="initLearnSession(this.value, false); renderCurrentView();" class="px-3.5 py-2 rounded-xl bg-pastelBlue-50 dark:bg-slate-700 text-slate-800 dark:text-white font-semibold text-sm border border-pastelBlue-200 dark:border-slate-600 focus:outline-none">
+                        ${UNITS_META.map(u => `<option value="${u.unit}" ${u.unit === st.unit ? 'selected' : ''}>Unit ${u.unit}: ${u.title}</option>`).join('')}
+                    </select>
+                    <span class="px-3 py-1.5 rounded-xl bg-pastelOrange-100 dark:bg-pastelOrange-500/20 text-pastelOrange-600 dark:text-pastelOrange-300 text-xs font-bold">
+                        ${st.index + 1} / ${list.length}
+                    </span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="initLearnSession(${st.unit}, false); renderCurrentView();" class="px-3 py-1.5 rounded-xl text-xs font-medium border ${!st.shuffled ? 'bg-pastelBlue-500 text-white border-pastelBlue-500' : 'bg-slate-50 dark:bg-slate-700 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600'}">
+                        <i class="fas fa-list-ol mr-1"></i> Gốc
+                    </button>
+                    <button onclick="initLearnSession(${st.unit}, true); renderCurrentView();" class="px-3 py-1.5 rounded-xl text-xs font-medium border ${st.shuffled ? 'bg-pastelBlue-500 text-white border-pastelBlue-500' : 'bg-slate-50 dark:bg-slate-700 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600'}">
+                        <i class="fas fa-random mr-1"></i> Shuffle
+                    </button>
+                    <button onclick="learnReverseOrder()" class="px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 hover:bg-slate-100">
+                        <i class="fas fa-arrows-alt-v mr-1"></i> Đảo thứ tự
+                    </button>
+                </div>
+            </div>
+
+            <!-- Visibility Toggles -->
+            <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+                <div class="text-xs text-slate-500 dark:text-slate-400">
+                    <span class="font-semibold text-slate-700 dark:text-slate-200">${unitMeta.viTitle}</span> • Phím tắt: <kbd class="px-1.5 py-0.5 bg-slate-200 dark:bg-slate-700 rounded text-[10px]">←</kbd> <kbd class="px-1.5 py-0.5 bg-slate-200 dark:bg-slate-700 rounded text-[10px]">→</kbd>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="toggleLearnVisibility('showVi')" class="px-2.5 py-1 rounded-lg text-xs font-medium ${st.showVi ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300' : 'bg-slate-200 dark:bg-slate-700 text-slate-500'}">
+                        <i class="fas ${st.showVi ? 'fa-eye' : 'fa-eye-slash'} mr-1"></i> Nghĩa Việt
+                    </button>
+                    <button onclick="toggleLearnVisibility('showDef')" class="px-2.5 py-1 rounded-lg text-xs font-medium ${st.showDef ? 'bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300' : 'bg-slate-200 dark:bg-slate-700 text-slate-500'}">
+                        <i class="fas ${st.showDef ? 'fa-eye' : 'fa-eye-slash'} mr-1"></i> English Def
+                    </button>
+                    <button onclick="toggleLearnVisibility('showEx')" class="px-2.5 py-1 rounded-lg text-xs font-medium ${st.showEx ? 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300' : 'bg-slate-200 dark:bg-slate-700 text-slate-500'}">
+                        <i class="fas ${st.showEx ? 'fa-eye' : 'fa-eye-slash'} mr-1"></i> Example
+                    </button>
+                </div>
+            </div>
+
+            <!-- Main Vocabulary Card -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
+                <div class="flex items-start justify-between gap-4">
+                    <div>
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-pastelBlue-100 text-pastelBlue-600 dark:bg-pastelBlue-500/20 dark:text-pastelBlue-300">
+                                ${escapeHTML(current.pos)}
+                            </span>
+                            <span class="text-sm font-mono text-slate-500 dark:text-slate-400">${escapeHTML(current.ipa)}</span>
+                            ${wordStatus === 'known' ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-700"><i class="fas fa-check mr-1"></i>Known</span>' : ''}
+                            ${wordStatus === 'review' ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-700"><i class="fas fa-exclamation mr-1"></i>Need Review</span>' : ''}
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-800 dark:text-white tracking-tight">
+                            ${escapeHTML(current.word)}
+                        </h2>
+                    </div>
+                    <button onclick="speakWord('${escapeHTML(current.word).replace(/'/g, "\\'")}')" class="w-12 h-12 rounded-2xl bg-pastelBlue-50 hover:bg-pastelBlue-100 dark:bg-slate-700 dark:hover:bg-slate-600 text-pastelBlue-600 dark:text-pastelBlue-300 flex items-center justify-center text-lg transition-transform active:scale-95 shrink-0" title="Listen pronunciation">
+                        <i class="fas fa-volume-up"></i>
+                    </button>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Vietnamese Meaning -->
+                    <div class="p-4 rounded-2xl bg-pastelOrange-50/70 dark:bg-slate-700/50 border border-pastelOrange-200/60 dark:border-slate-600">
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-pastelOrange-600 dark:text-pastelOrange-300 mb-1">Vietnamese Meaning</div>
+                        ${st.showVi
+                            ? `<div class="text-lg font-bold text-slate-800 dark:text-white">${escapeHTML(current.vietnamese)}</div>`
+                            : `<div class="text-sm italic text-slate-400">Đã ẩn nghĩa tiếng Việt (Nhấn nút Nghĩa Việt để hiện)</div>`
+                        }
+                    </div>
+
+                    <!-- English Definition -->
+                    <div class="p-4 rounded-2xl bg-pastelBlue-50/70 dark:bg-slate-700/50 border border-pastelBlue-200/60 dark:border-slate-600">
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-pastelBlue-600 dark:text-pastelBlue-300 mb-1">English Definition</div>
+                        ${st.showDef
+                            ? `<div class="text-base text-slate-700 dark:text-slate-200 leading-relaxed font-medium">${escapeHTML(current.definition)}</div>`
+                            : `<div class="text-sm italic text-slate-400">Đã ẩn định nghĩa tiếng Anh</div>`
+                        }
+                    </div>
+
+                    <!-- Example Sentence -->
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-700/30 border border-slate-200/80 dark:border-slate-700">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Office Context Example</span>
+                            ${st.showEx ? `<button onclick="speakWord('${escapeHTML(current.example).replace(/'/g, "\\'")}')" class="text-xs text-pastelBlue-500 hover:underline"><i class="fas fa-volume-up mr-1"></i>Nghe câu</button>` : ''}
+                        </div>
+                        ${st.showEx
+                            ? `<div class="text-sm sm:text-base text-slate-700 dark:text-slate-300 italic">"${escapeHTML(current.example)}"</div>`
+                            : `<div class="text-sm italic text-slate-400">Đã ẩn câu ví dụ</div>`
+                        }
+                    </div>
+                </div>
+
+                <!-- Status & Navigation Actions -->
+                <div class="pt-4 border-t border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-2.5 w-full sm:w-auto">
+                        <button onclick="learnMarkStatus('known')" class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center justify-center gap-2 ${wordStatus === 'known' ? 'bg-emerald-600 text-white shadow-sm' : 'bg-emerald-50 hover:bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300'}">
+                            <i class="fas fa-check-circle"></i> Known
+                        </button>
+                        <button onclick="learnMarkStatus('review')" class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-sm font-semibold transition-all flex items-center justify-center gap-2 ${wordStatus === 'review' ? 'bg-rose-600 text-white shadow-sm' : 'bg-rose-50 hover:bg-rose-100 text-rose-700 dark:bg-rose-900/30 dark:text-rose-300'}">
+                            <i class="fas fa-bookmark"></i> Need to Review
+                        </button>
+                    </div>
+
+                    <div class="flex items-center gap-2.5 w-full sm:w-auto">
+                        <button onclick="learnSetIndex(${st.index - 1})" ${st.index === 0 ? 'disabled' : ''} class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 disabled:opacity-40 hover:bg-slate-200 transition-colors">
+                            <i class="fas fa-arrow-left mr-1"></i> Previous
+                        </button>
+                        <button onclick="learnSetIndex(${st.index + 1})" ${st.index === list.length - 1 ? 'disabled' : ''} class="flex-1 sm:flex-none px-5 py-2.5 rounded-xl text-sm font-semibold bg-pastelBlue-500 hover:bg-pastelBlue-600 text-white disabled:opacity-40 transition-colors">
+                            Next <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Word Strip Navigator -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 border border-slate-200 dark:border-slate-700">
+                <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2.5">Chuyển nhanh từ vựng trong Unit ${st.unit}:</div>
+                <div class="flex flex-wrap gap-1.5">
+                    ${list.map((item, i) => {
+                        const s = appState.wordStatus[item.id];
+                        let cls = "bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300";
+                        if (i === st.index) cls = "bg-pastelBlue-500 text-white font-bold ring-2 ring-pastelBlue-300";
+                        else if (s === 'known') cls = "bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300";
+                        else if (s === 'review') cls = "bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300";
+                        return `<button onclick="learnSetIndex(${i})" class="px-2.5 py-1.5 rounded-lg text-xs transition-all ${cls}">${i + 1}. ${escapeHTML(item.word)}</button>`;
+                    }).join('')}
+                </div>
+            </div>
+        </div>
+    `;
+}
+
+/* -------------------- 4. FLASHCARDS VIEW -------------------- */
+function initFlashcardSession(unitFilter = 'all', onlyDifficult = false, doShuffle = false) {
+    sessionState.flashcards.unit = unitFilter;
+    sessionState.flashcards.onlyDifficult = onlyDifficult;
+    let pool = unitFilter === 'all'
+        ? [...VOCAB_DB]
+        : VOCAB_DB.filter(w => w.unit === Number(unitFilter));
+
+    if (onlyDifficult) {
+        pool = pool.filter(w => appState.wordStatus[w.id] === 'review' || appState.mistakes[w.id]);
+    }
+    if (doShuffle) {
+        pool = shuffleArray(pool);
+    }
+    sessionState.flashcards.list = pool;
+    sessionState.flashcards.index = 0;
+    sessionState.flashcards.flipped = false;
+}
+
+function flipFlashcard() {
+    sessionState.flashcards.flipped = !sessionState.flashcards.flipped;
+    const inner = document.getElementById('flashcardInner');
+    if (inner) {
+        inner.classList.toggle('rotate-y-180', sessionState.flashcards.flipped);
+    } else {
+        renderCurrentView();
+    }
+}
+
+function flashcardMove(delta) {
+    const fc = sessionState.flashcards;
+    const next = fc.index + delta;
+    if (next < 0 || next >= fc.list.length) return;
+    fc.index = next;
+    fc.flipped = false;
+    renderCurrentView();
+}
+
+function flashcardMark(status) {
+    const fc = sessionState.flashcards;
+    const item = fc.list[fc.index];
+    if (!item) return;
+    appState.wordStatus[item.id] = status;
+    saveState();
+    showToast(status === 'known' ? 'Đã đánh dấu Known!' : 'Đã đánh dấu Difficult!');
+    if (fc.index < fc.list.length - 1) {
+        flashcardMove(1);
+    } else {
+        renderCurrentView();
+    }
+}
+
+function renderFlashcardsView() {
+    const fc = sessionState.flashcards;
+    if (!fc.list || (fc.list.length === 0 && !fc.onlyDifficult)) {
+        initFlashcardSession(fc.unit || 'all', false, false);
+    }
+
+    const total = fc.list.length;
+    const current = fc.list[fc.index];
+
+    return `
+        <div class="max-w-3xl mx-auto space-y-5">
+            <!-- Controls Header -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 border border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex flex-wrap items-center gap-2">
+                    <select onchange="initFlashcardSession(this.value, ${fc.onlyDifficult}, false); renderCurrentView();" class="px-3 py-2 rounded-xl bg-pastelBlue-50 dark:bg-slate-700 text-sm font-semibold border border-pastelBlue-200 dark:border-slate-600">
+                        <option value="all" ${fc.unit === 'all' ? 'selected' : ''}>All Units (1–16)</option>
+                        ${UNITS_META.map(u => `<option value="${u.unit}" ${String(fc.unit) === String(u.unit) ? 'selected' : ''}>Unit ${u.unit}: ${u.title}</option>`).join('')}
+                    </select>
+
+                    <button onclick="sessionState.flashcards.direction = '${fc.direction === 'en_vi' ? 'vi_en' : 'en_vi'}'; sessionState.flashcards.flipped = false; renderCurrentView();" class="px-3 py-2 rounded-xl bg-pastelOrange-100 dark:bg-pastelOrange-500/20 text-pastelOrange-600 dark:text-pastelOrange-300 text-xs font-bold">
+                        <i class="fas fa-exchange-alt mr-1"></i> ${fc.direction === 'en_vi' ? 'EN → VI' : 'VI → EN'}
+                    </button>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="initFlashcardSession('${fc.unit}', ${!fc.onlyDifficult}, false); renderCurrentView();" class="px-3 py-2 rounded-xl text-xs font-semibold border ${fc.onlyDifficult ? 'bg-rose-500 text-white border-rose-500' : 'bg-slate-50 dark:bg-slate-700 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600'}">
+                        <i class="fas fa-fire mr-1"></i> Difficult Only
+                    </button>
+                    <button onclick="initFlashcardSession('${fc.unit}', ${fc.onlyDifficult}, true); renderCurrentView();" class="px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200">
+                        <i class="fas fa-random mr-1"></i> Shuffle
+                    </button>
+                </div>
+            </div>
+
+            ${total === 0 ? `
+                <div class="bg-white dark:bg-slate-800 rounded-3xl p-10 text-center border border-slate-200 dark:border-slate-700 space-y-3">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-600 mx-auto flex items-center justify-center text-2xl"><i class="fas fa-check"></i></div>
+                    <h3 class="text-lg font-bold">Không có thẻ Difficult nào trong phạm vi này!</h3>
+                    <p class="text-sm text-slate-500">Bạn có thể chuyển sang chế độ học toàn bộ thẻ của Unit.</p>
+                    <button onclick="initFlashcardSession('${fc.unit}', false, false); renderCurrentView();" class="px-4 py-2 rounded-xl bg-pastelBlue-500 text-white text-sm font-semibold">Xem tất cả thẻ</button>
+                </div>
+            ` : `
+                <!-- Progress Indicator -->
+                <div class="flex items-center justify-between text-xs font-semibold text-slate-500 px-1">
+                    <span>Unit ${current.unit}: ${current.unitTitle}</span>
+                    <span>Card ${fc.index + 1} / ${total}</span>
+                </div>
+
+                <!-- 3D Flip Card -->
+                <div class="perspective-1000 w-full h-80 sm:h-96 cursor-pointer select-none" onclick="flipFlashcard()">
+                    <div id="flashcardInner" class="relative w-full h-full transform-style-3d card-transition ${fc.flipped ? 'rotate-y-180' : ''}">
+                        
+                        <!-- FRONT FACE -->
+                        <div class="absolute inset-0 backface-hidden bg-white dark:bg-slate-800 rounded-3xl border-2 border-pastelBlue-200 dark:border-slate-700 shadow-md p-6 sm:p-10 flex flex-col items-center justify-center text-center">
+                            <div class="absolute top-5 left-5 flex items-center gap-2">
+                                <span class="px-3 py-1 rounded-full text-xs font-bold bg-pastelBlue-100 text-pastelBlue-600 dark:bg-slate-700 dark:text-pastelBlue-300">${escapeHTML(current.pos)}</span>
+                                ${appState.wordStatus[current.id] === 'review' ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-600">Difficult</span>' : ''}
+                            </div>
+                            <button onclick="event.stopPropagation(); speakWord('${escapeHTML(current.word).replace(/'/g, "\\'")}')" class="absolute top-5 right-5 w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-700 text-pastelBlue-500 hover:bg-pastelBlue-100 flex items-center justify-center">
+                                <i class="fas fa-volume-up"></i>
+                            </button>
+
+                            ${fc.direction === 'en_vi' ? `
+                                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-800 dark:text-white mb-2">${escapeHTML(current.word)}</h2>
+                                <p class="text-sm font-mono text-slate-400">${escapeHTML(current.ipa)}</p>
+                            ` : `
+                                <h2 class="text-2xl sm:text-3xl font-extrabold text-pastelOrange-600 dark:text-pastelOrange-300 mb-2">${escapeHTML(current.vietnamese)}</h2>
+                                <p class="text-xs text-slate-400">Đoán từ tiếng Anh tương ứng</p>
+                            `}
+
+                            <div class="absolute bottom-5 text-xs text-slate-400 flex items-center gap-1.5">
+                                <i class="fas fa-hand-pointer"></i> Chạm hoặc nhấn Space để lật thẻ
+                            </div>
+                        </div>
+
+                        <!-- BACK FACE -->
+                        <div class="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-pastelBlue-50 to-pastelOrange-50 dark:from-slate-800 dark:to-slate-800 rounded-3xl border-2 border-pastelOrange-200 dark:border-slate-600 shadow-md p-6 sm:p-8 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-200/70 dark:border-slate-700 pb-3 mb-3">
+                                    <div>
+                                        <span class="text-lg font-extrabold text-slate-800 dark:text-white">${escapeHTML(current.word)}</span>
+                                        <span class="text-xs font-mono text-slate-500 ml-2">${escapeHTML(current.ipa)}</span>
+                                    </div>
+                                    <button onclick="event.stopPropagation(); speakWord('${escapeHTML(current.word).replace(/'/g, "\\'")}')" class="w-9 h-9 rounded-xl bg-white dark:bg-slate-700 text-pastelBlue-500 flex items-center justify-center shadow-2xs">
+                                        <i class="fas fa-volume-up"></i>
+                                    </button>
+                                </div>
+
+                                <div class="space-y-3 text-left">
+                                    <div>
+                                        <span class="text-[10px] font-bold uppercase text-pastelOrange-600 dark:text-pastelOrange-300">Nghĩa tiếng Việt:</span>
+                                        <p class="text-base sm:text-lg font-bold text-slate-800 dark:text-white">${escapeHTML(current.vietnamese)}</p>
+                                    </div>
+                                    <div>
+                                        <span class="text-[10px] font-bold uppercase text-pastelBlue-600 dark:text-pastelBlue-300">English Definition:</span>
+                                        <p class="text-sm text-slate-700 dark:text-slate-200 leading-snug">${escapeHTML(current.definition)}</p>
+                                    </div>
+                                    <div>
+                                        <span class="text-[10px] font-bold uppercase text-slate-500">Example:</span>
+                                        <p class="text-xs sm:text-sm italic text-slate-600 dark:text-slate-300">"${escapeHTML(current.example)}"</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-center text-[11px] text-slate-400">Chạm để lật lại mặt trước</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Controls -->
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <div class="flex items-center gap-2 w-full sm:w-auto">
+                        <button onclick="flashcardMark('known')" class="flex-1 sm:flex-none px-4 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-xs">
+                            <i class="fas fa-check mr-1"></i> Mark as Known
+                        </button>
+                        <button onclick="flashcardMark('review')" class="flex-1 sm:flex-none px-4 py-3 rounded-xl bg-rose-500 hover:bg-rose-600 text-white text-xs font-bold shadow-xs">
+                            <i class="fas fa-exclamation-circle mr-1"></i> Mark as Difficult
+                        </button>
+                    </div>
+
+                    <div class="flex items-center gap-2 w-full sm:w-auto">
+                        <button onclick="flashcardMove(-1)" ${fc.index === 0 ? 'disabled' : ''} class="flex-1 sm:flex-none px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold disabled:opacity-40">
+                            <i class="fas fa-chevron-left mr-1"></i> Prev
+                        </button>
+                        <button onclick="flipFlashcard()" class="px-4 py-3 rounded-xl bg-pastelOrange-100 dark:bg-slate-700 text-pastelOrange-600 dark:text-pastelOrange-300 text-sm font-semibold">
+                            Flip
+                        </button>
+                        <button onclick="flashcardMove(1)" ${fc.index === total - 1 ? 'disabled' : ''} class="flex-1 sm:flex-none px-4 py-3 rounded-xl bg-pastelBlue-500 text-white text-sm font-semibold disabled:opacity-40">
+                            Next <i class="fas fa-chevron-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            `}
+        </div>
+    `;
+}
+
+/* -------------------- 5. PRACTICE EXERCISES (1, 2, 3, 4) -------------------- */
+const EXERCISE_META = {
+    ex_def_to_word: {
+        title: "Exercise 1: Choose the Correct Vocabulary",
+        desc: "Đọc định nghĩa tiếng Anh và chọn từ/cụm từ chính xác nhất.",
+        badgeColor: "bg-emerald-100 text-emerald-700"
+    },
+    ex_word_to_def: {
+        title: "Exercise 2: Choose the Correct Definition",
+        desc: "Đọc từ vựng tiếng Anh và chọn định nghĩa tiếng Anh đúng nhất.",
+        badgeColor: "bg-indigo-100 text-indigo-700"
+    },
+    ex_context: {
+        title: "Exercise 3: Vocabulary in Context (Complete the Sentence)",
+        desc: "Chọn từ vựng phù hợp nhất về ngữ pháp và ngữ cảnh văn phòng để hoàn thành câu.",
+        badgeColor: "bg-amber-100 text-amber-700"
+    },
+    ex_vi_to_en: {
+        title: "Exercise 4: Vietnamese to English",
+        desc: "Nhìn nghĩa tiếng Việt và chọn từ/cụm từ tiếng Anh tương ứng.",
+        badgeColor: "bg-cyan-100 text-cyan-700"
+    }
+};
+
+function startQuizSession(customPool = null) {
+    const qz = sessionState.quiz;
+    let pool = customPool;
+
+    if (!pool) {
+        pool = qz.unit === 'all'
+            ? [...VOCAB_DB]
+            : VOCAB_DB.filter(w => w.unit === Number(qz.unit));
+    }
+
+    pool = shuffleArray(pool);
+    if (qz.countOption !== 'all') {
+        const limit = Number(qz.countOption);
+        pool = pool.slice(0, Math.min(limit, pool.length));
+    }
+
+    qz.questions = pool.map(item => buildQuestionObject(item, qz.mode));
+    qz.currentIndex = 0;
+    qz.answered = false;
+    qz.selectedOption = null;
+    qz.score = 0;
+    qz.active = true;
+    renderCurrentView();
+}
+
+function submitQuizAnswer(optIdx) {
+    const qz = sessionState.quiz;
+    if (qz.answered) return;
+    const q = qz.questions[qz.currentIndex];
+    qz.answered = true;
+    qz.selectedOption = optIdx;
+
+    const isCorrect = optIdx === q.correctIndex;
+    if (isCorrect) qz.score += 1;
+
+    recordAnswer(q.item, q.qType, isCorrect, q.options[optIdx]);
+    renderCurrentView();
+}
+
+function nextQuizQuestion() {
+    const qz = sessionState.quiz;
+    if (qz.currentIndex < qz.questions.length - 1) {
+        qz.currentIndex += 1;
+        qz.answered = false;
+        qz.selectedOption = null;
+        renderCurrentView();
+    } else {
+        // Finished
+        qz.currentIndex += 1;
+        renderCurrentView();
+    }
+}
+
+function renderExerciseView() {
+    const qz = sessionState.quiz;
+    const meta = EXERCISE_META[qz.mode];
+
+    // Setup Screen
+    if (!qz.active) {
+        const availableCount = qz.unit === 'all'
+            ? VOCAB_DB.length
+            : VOCAB_DB.filter(w => w.unit === Number(qz.unit)).length;
+
+        return `
+            <div class="max-w-2xl mx-auto bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 shadow-xs space-y-6">
+                <div>
+                    <span class="px-3 py-1 rounded-full text-xs font-bold ${meta.badgeColor}">Interactive Practice</span>
+                    <h2 class="text-2xl font-extrabold text-slate-800 dark:text-white mt-3">${meta.title}</h2>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">${meta.desc}</p>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-500 mb-2">1. Chọn phạm vi Unit</label>
+                        <select onchange="sessionState.quiz.unit = this.value; renderCurrentView();" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-sm font-semibold">
+                            <option value="all" ${qz.unit === 'all' ? 'selected' : ''}>Toàn bộ 16 Units (${VOCAB_DB.length} từ)</option>
+                            ${UNITS_META.map(u => {
+                                const c = VOCAB_DB.filter(w => w.unit === u.unit).length;
+                                return `<option value="${u.unit}" ${String(qz.unit) === String(u.unit) ? 'selected' : ''}>Unit ${u.unit}: ${u.title} (${c} từ)</option>`;
+                            }).join('')}
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-500 mb-2">2. Số lượng câu hỏi (Không lặp từ)</label>
+                        <div class="grid grid-cols-4 gap-2">
+                            ${['10', '20', '40', 'all'].map(opt => `
+                                <button onclick="sessionState.quiz.countOption = '${opt}'; renderCurrentView();" class="py-2.5 px-3 rounded-xl text-xs font-bold border transition-all ${qz.countOption === opt ? 'bg-pastelBlue-500 text-white border-pastelBlue-500' : 'bg-slate-50 dark:bg-slate-700 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600'}">
+                                    ${opt === 'all' ? `All (${availableCount})` : `${opt} câu`}
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+
+                <button onclick="startQuizSession()" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-pastelBlue-500 to-pastelOrange-400 hover:opacity-95 text-white font-bold text-sm shadow-md transition-all">
+                    <i class="fas fa-play mr-2"></i> Bắt đầu luyện tập
+                </button>
+            </div>
+        `;
+    }
+
+    // Completion Screen
+    if (qz.currentIndex >= qz.questions.length) {
+        const total = qz.questions.length;
+        const pct = Math.round((qz.score / total) * 100);
+        return `
+            <div class="max-w-xl mx-auto bg-white dark:bg-slate-800 rounded-3xl p-8 border border-slate-200 dark:border-slate-700 text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-pastelBlue-100 text-pastelBlue-600 mx-auto flex items-center justify-center text-3xl">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-extrabold text-slate-800 dark:text-white">Hoàn thành bài luyện tập!</h2>
+                    <p class="text-sm text-slate-500 mt-1">${meta.title}</p>
+                </div>
+                <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-700/50 flex justify-around">
+                    <div>
+                        <div class="text-2xl font-extrabold text-emerald-600">${qz.score}/${total}</div>
+                        <div class="text-xs text-slate-500">Số câu đúng</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-extrabold text-pastelBlue-600">${pct}%</div>
+                        <div class="text-xs text-slate-500">Độ chính xác</div>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                    <button onclick="startQuizSession()" class="px-5 py-3 rounded-xl bg-pastelBlue-500 text-white text-sm font-semibold">
+                        <i class="fas fa-redo mr-1"></i> Luyện lại lượt mới
+                    </button>
+                    <button onclick="sessionState.quiz.active = false; renderCurrentView();" class="px-5 py-3 rounded-xl bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-semibold">
+                        Đổi Unit / Cài đặt
+                    </button>
+                </div>
+            </div>
+        `;
+    }
+
+    // Active Question Screen
+    const q = qz.questions[qz.currentIndex];
+    const letters = ['A', 'B', 'C', 'D'];
+
+    return `
+        <div class="max-w-3xl mx-auto space-y-5">
+            <!-- Progress Header -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                    <button onclick="sessionState.quiz.active = false; renderCurrentView();" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-700 text-slate-500 hover:text-slate-700 text-xs">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <span class="text-xs font-bold text-slate-600 dark:text-slate-300">
+                        Câu ${qz.currentIndex + 1} / ${qz.questions.length}
+                    </span>
+                </div>
+                <div class="flex-1 max-w-xs bg-slate-100 dark:bg-slate-700 h-2 rounded-full overflow-hidden">
+                    <div class="bg-pastelBlue-500 h-full transition-all" style="width: ${((qz.currentIndex + 1)/qz.questions.length)*100}%"></div>
+                </div>
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-700">
+                    Đúng: ${qz.score}
+                </span>
+            </div>
+
+            <!-- Question Card -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 shadow-xs space-y-6">
+                <div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-semibold text-pastelOrange-600 dark:text-pastelOrange-300">${q.subPrompt}</span>
+                        <span class="text-[11px] px-2.5 py-0.5 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-500">Unit ${q.item.unit}</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-3">
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-800 dark:text-white leading-snug">
+                            ${escapeHTML(q.prompt)}
+                        </h3>
+                        ${q.qType === 'ex_word_to_def' ? `
+                            <button onclick="speakWord('${escapeHTML(q.item.word).replace(/'/g, "\\'")}')" class="w-10 h-10 rounded-xl bg-pastelBlue-50 dark:bg-slate-700 text-pastelBlue-500 shrink-0 flex items-center justify-center">
+                                <i class="fas fa-volume-up"></i>
+                            </button>
+                        ` : ''}
+                    </div>
+                </div>
+
+                <!-- 4 Options -->
+                <div class="space-y-3">
+                    ${q.options.map((optText, idx) => {
+                        let btnStyle = "bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 hover:border-pastelBlue-400 text-slate-700 dark:text-slate-200";
+                        let badgeStyle = "bg-white dark:bg-slate-600 text-slate-600 dark:text-slate-200";
+                        let statusIcon = "";
+
+                        if (qz.answered) {
+                            if (idx === q.correctIndex) {
+                                btnStyle = "bg-emerald-50 dark:bg-emerald-900/30 border-emerald-500 text-emerald-800 dark:text-emerald-200 font-semibold";
+                                badgeStyle = "bg-emerald-500 text-white";
+                                statusIcon = '<i class="fas fa-check-circle text-emerald-500 text-lg"></i>';
+                            } else if (idx === qz.selectedOption) {
+                                btnStyle = "bg-rose-50 dark:bg-rose-900/30 border-rose-500 text-rose-800 dark:text-rose-200";
+                                badgeStyle = "bg-rose-500 text-white";
+                                statusIcon = '<i class="fas fa-times-circle text-rose-500 text-lg"></i>';
+                            } else {
+                                btnStyle = "opacity-55 bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700";
+                            }
+                        }
+
+                        return `
+                            <button onclick="submitQuizAnswer(${idx})" ${qz.answered ? 'disabled' : ''} class="w-full text-left p-4 rounded-2xl border-2 transition-all flex items-center justify-between gap-3 ${btnStyle}">
+                                <div class="flex items-center gap-3.5">
+                                    <span class="w-8 h-8 rounded-xl flex items-center justify-center text-xs font-bold shrink-0 shadow-2xs ${badgeStyle}">
+                                        ${letters[idx]}
+                                    </span>
+                                    <span class="text-sm sm:text-base leading-snug">${escapeHTML(optText)}</span>
+                                </div>
+                                ${statusIcon}
+                            </button>
+                        `;
+                    }).join('')}
+                </div>
+
+                <!-- Post-Answer Detailed Explanation -->
+                ${qz.answered ? `
+                    <div class="p-5 rounded-2xl bg-pastelBlue-50/80 dark:bg-slate-700/60 border border-pastelBlue-200 dark:border-slate-600 space-y-2 animate-fadeIn">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <span class="font-extrabold text-base text-pastelBlue-600 dark:text-pastelBlue-300">${escapeHTML(q.item.word)}</span>
+                                <span class="text-xs px-2 py-0.5 rounded bg-white dark:bg-slate-600 font-semibold">${escapeHTML(q.item.pos)}</span>
+                            </div>
+                            <button onclick="speakWord('${escapeHTML(q.item.word).replace(/'/g, "\\'")}')" class="text-xs font-semibold text-pastelBlue-600 dark:text-pastelBlue-300">
+                                <i class="fas fa-volume-up mr-1"></i> Phát âm
+                            </button>
+                        </div>
+                        <p class="text-sm font-bold text-pastelOrange-600 dark:text-pastelOrange-300">Nghĩa: ${escapeHTML(q.item.vietnamese)}</p>
+                        <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-200"><strong>Definition:</strong> ${escapeHTML(q.item.definition)}</p>
+                        <p class="text-xs italic text-slate-600 dark:text-slate-300"><strong>Example:</strong> "${escapeHTML(q.item.example)}"</p>
+                    </div>
+
+                    <div class="flex justify-end">
+                        <button onclick="nextQuizQuestion()" class="px-6 py-3 rounded-xl bg-pastelBlue-500 hover:bg-pastelBlue-600 text-white font-bold text-sm shadow-sm">
+                            ${qz.currentIndex === qz.questions.length - 1 ? 'Xem kết quả' : 'Next Question'} <i class="fas fa-arrow-right ml-1.5"></i>
+                        </button>
+                    </div>
+                ` : ''}
+            </div>
+        </div>
+    `;
+}
+
+/* -------------------- 6. MISTAKE REVIEW VIEW -------------------- */
+function practiceMistakes(filterUnit = 'all') {
+    const mistakeIds = Object.keys(appState.mistakes);
+    let items = VOCAB_DB.filter(w => mistakeIds.includes(w.id));
+    if (filterUnit !== 'all') {
+        items = items.filter(w => w.unit === Number(filterUnit));
+    }
+    if (items.length === 0) {
+        showToast("Không có từ sai trong mục này!", "error");
+        return;
+    }
+    // Sort by mistake count descending so high-mistake words appear first
+    items.sort((a, b) => (appState.mistakes[b.id]?.count || 0) - (appState.mistakes[a.id]?.count || 0));
+
+    sessionState.quiz.mode = 'ex_def_to_word';
+    sessionState.quiz.unit = String(filterUnit);
+    sessionState.quiz.countOption = 'all';
+    sessionState.quiz.questions = items.map(item => {
+        const recordedType = appState.mistakes[item.id]?.type || 'ex_def_to_word';
+        return buildQuestionObject(item, recordedType);
+    });
+    sessionState.quiz.currentIndex = 0;
+    sessionState.quiz.answered = false;
+    sessionState.quiz.selectedOption = null;
+    sessionState.quiz.score = 0;
+    sessionState.quiz.active = true;
+
+    currentView = 'ex_def_to_word';
+    renderCurrentView();
+}
+
+function resolveMistake(vocabId) {
+    delete appState.mistakes[vocabId];
+    appState.wordStatus[vocabId] = 'known';
+    saveState();
+    showToast("Đã đánh dấu ghi nhớ và xóa khỏi danh sách sai!");
+    renderCurrentView();
+}
+
+function resetMistakeHistory() {
+    showConfirmModal(
+        "Xóa lịch sử câu sai?",
+        "Tất cả danh sách từ vựng trả lời sai sẽ được đặt lại về 0.",
+        () => {
+            appState.mistakes = {};
+            saveState();
+            showToast("Đã xóa lịch sử lỗi sai.");
+            renderCurrentView();
+        }
+    );
+}
+
+function renderMistakesView() {
+    const mistakeEntries = Object.entries(appState.mistakes)
+        .map(([id, info]) => {
+            const vocab = VOCAB_DB.find(w => w.id === id);
+            return vocab ? { vocab, ...info } : null;
+        })
+        .filter(Boolean)
+        .sort((a, b) => b.count - a.count);
+
+    return `
+        <div class="max-w-5xl mx-auto space-y-6">
+            <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-200 dark:border-slate-700 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-2xl font-extrabold text-slate-800 dark:text-white flex items-center gap-2">
+                        <i class="fas fa-rotate-left text-rose-500"></i> Mistake Review
+                    </h2>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                        Hệ thống tự động lưu các từ trả lời sai và ưu tiên lặp lại những từ sai nhiều lần.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="practiceMistakes('all')" ${mistakeEntries.length === 0 ? 'disabled' : ''} class="px-4 py-2.5 rounded-xl bg-rose-500 hover:bg-rose-600 disabled:opacity-40 text-white text-xs font-bold shadow-xs">
+                        <i class="fas fa-play mr-1"></i> Practice All Mistakes (${mistakeEntries.length})
+                    </button>
+                    <button onclick="resetMistakeHistory()" ${mistakeEntries.length === 0 ? 'disabled' : ''} class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 disabled:opacity-40 text-xs font-semibold">
+                        Reset History
+                    </button>
+                </div>
+            </div>
+
+            ${mistakeEntries.length === 0 ? `
+                <div class="bg-white dark:bg-slate-800 rounded-3xl p-12 text-center border border-slate-200 dark:border-slate-700 space-y-3">
+                    <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-600 mx-auto flex items-center justify-center text-3xl">
+                        <i class="fas fa-smile-beam"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 dark:text-white">Tuyệt vời! Bạn chưa có câu sai nào cần ôn tập.</h3>
+                    <p class="text-sm text-slate-500">Hãy làm các bài tập hoặc Test Mode để kiểm tra trí nhớ của bạn.</p>
+                </div>
+            ` : `
+                <div class="space-y-3">
+                    ${mistakeEntries.map(m => `
+                        <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div class="space-y-1">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-pastelBlue-100 text-pastelBlue-600">Unit ${m.vocab.unit}</span>
+                                    <span class="font-extrabold text-base text-slate-800 dark:text-white">${escapeHTML(m.vocab.word)}</span>
+                                    <span class="text-xs text-slate-400">(${escapeHTML(m.vocab.pos)})</span>
+                                    <span class="px-2 py-0.5 rounded-full text-xs font-bold bg-rose-100 text-rose-600">Sai ${m.count} lần</span>
+                                </div>
+                                <p class="text-sm font-semibold text-pastelOrange-600 dark:text-pastelOrange-300">${escapeHTML(m.vocab.vietnamese)}</p>
+                                <p class="text-xs text-slate-600 dark:text-slate-300">${escapeHTML(m.vocab.definition)}</p>
+                                ${m.lastWrong ? `<p class="text-xs text-rose-500">Lần sai gần nhất chọn: <span class="line-through">${escapeHTML(m.lastWrong)}</span></p>` : ''}
+                            </div>
+                            <div class="flex sm:flex-col gap-2 shrink-0">
+                                <button onclick="practiceMistakes(${m.vocab.unit})" class="px-3.5 py-2 rounded-xl bg-pastelOrange-100 text-pastelOrange-600 hover:bg-pastelOrange-200 text-xs font-bold">
+                                    Ôn Unit ${m.vocab.unit}
+                                </button>
+                                <button onclick="resolveMistake('${m.vocab.id}')" class="px-3.5 py-2 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 text-xs font-semibold">
+                                    <i class="fas fa-check mr-1"></i> Đã nhớ
+                                </button>
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+            `}
+        </div>
+    `;
+}
+
+/* -------------------- 7. TEST MODE VIEW -------------------- */
+function toggleTestUnit(uNum) {
+    const arr = sessionState.test.selectedUnits;
+    const idx = arr.indexOf(uNum);
+    if (idx > -1) {
+        if (arr.length > 1) arr.splice(idx, 1);
+    } else {
+        arr.push(uNum);
+    }
+    renderCurrentView();
+}
+
+function selectAllTestUnits(selectAll) {
+    sessionState.test.selectedUnits = selectAll ? UNITS_META.map(u => u.unit) : [1];
+    renderCurrentView();
+}
+
+function startMockTest(retryVocabIds = null) {
+    const t = sessionState.test;
+    let pool = [];
+
+    if (retryVocabIds && retryVocabIds.length > 0) {
+        pool = VOCAB_DB.filter(w => retryVocabIds.includes(w.id));
+    } else {
+        pool = VOCAB_DB.filter(w => t.selectedUnits.includes(w.unit));
+    }
+
+    pool = shuffleArray(pool);
+    if (!retryVocabIds && t.countOption !== 'all') {
+        pool = pool.slice(0, Math.min(Number(t.countOption), pool.length));
+    }
+
+    const qTypes = ['ex_def_to_word', 'ex_word_to_def', 'ex_context', 'ex_vi_to_en'];
+    t.questions = pool.map((item, idx) => {
+        const chosenType = qTypes[idx % qTypes.length];
+        return buildQuestionObject(item, chosenType);
+    });
+
+    t.currentIndex = 0;
+    t.userAnswers = {};
+    t.flagged = {};
+    t.active = true;
+    t.finished = false;
+    t.timerSeconds = 0;
+
+    if (t.timerInterval) clearInterval(t.timerInterval);
+    if (t.useTimer) {
+        t.timerInterval = setInterval(() => {
+            t.timerSeconds += 1;
+            const el = document.getElementById('testTimerDisplay');
+            if (el) el.textContent = formatDuration(t.timerSeconds);
+        }, 1000);
+    }
+
+    renderCurrentView();
+}
+
+function formatDuration(sec) {
+    const m = String(Math.floor(sec / 60)).padStart(2, '0');
+    const s = String(sec % 60).padStart(2, '0');
+    return `${m}:${s}`;
+}
+
+function selectTestAnswer(optIdx) {
+    sessionState.test.userAnswers[sessionState.test.currentIndex] = optIdx;
+    renderCurrentView();
+}
+
+function toggleTestFlag() {
+    const idx = sessionState.test.currentIndex;
+    sessionState.test.flagged[idx] = !sessionState.test.flagged[idx];
+    renderCurrentView();
+}
+
+function confirmSubmitTest() {
+    const t = sessionState.test;
+    const answeredCount = Object.keys(t.userAnswers).length;
+    const total = t.questions.length;
+    const msg = answeredCount < total
+        ? `Bạn mới hoàn thành ${answeredCount}/${total} câu. Bạn có chắc chắn muốn nộp bài ngay bây giờ?`
+        : `Bạn đã hoàn thành tất cả ${total} câu. Xác nhận nộp bài để xem điểm?`;
+
+    showConfirmModal("Nộp bài kiểm tra?", msg, () => {
+        finishMockTest();
+    });
+}
+
+function finishMockTest() {
+    const t = sessionState.test;
+    if (t.timerInterval) clearInterval(t.timerInterval);
+
+    let correctCount = 0;
+    t.questions.forEach((q, idx) => {
+        const userChoice = t.userAnswers[idx];
+        const isCorrect = userChoice === q.correctIndex;
+        if (isCorrect) {
+            correctCount += 1;
+            recordAnswer(q.item, q.qType, true, q.options[userChoice]);
+        } else {
+            const chosenText = userChoice !== undefined ? q.options[userChoice] : "(Không trả lời)";
+            recordAnswer(q.item, q.qType, false, chosenText);
+        }
+    });
+
+    const accuracy = Math.round((correctCount / t.questions.length) * 100);
+    appState.testHistory.unshift({
+        date: new Date().toLocaleString('vi-VN'),
+        units: [...t.selectedUnits].sort((a, b) => a - b),
+        score: correctCount,
+        total: t.questions.length,
+        accuracy,
+        duration: formatDuration(t.timerSeconds)
+    });
+    if (appState.testHistory.length > 20) appState.testHistory.pop();
+    saveState();
+
+    t.active = false;
+    t.finished = true;
+    renderCurrentView();
+}
+
+function renderTestView() {
+    const t = sessionState.test;
+
+    // 1. TEST RESULTS SCREEN
+    if (t.finished) {
+        const total = t.questions.length;
+        let correct = 0;
+        const wrongVocabIds = [];
+
+        t.questions.forEach((q, idx) => {
+            if (t.userAnswers[idx] === q.correctIndex) {
+                correct++;
+            } else {
+                wrongVocabIds.push(q.vocabId);
+            }
+        });
+        const incorrect = total - correct;
+        const accuracy = Math.round((correct / total) * 100);
+
+        return `
+            <div class="max-w-4xl mx-auto space-y-6">
+                <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 text-center space-y-5">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pastelBlue-100 text-pastelBlue-600 text-xs font-bold">
+                        Test Summary Report
+                    </div>
+                    <h2 class="text-3xl font-extrabold text-slate-800 dark:text-white">Kết quả kiểm tra tổng hợp</h2>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+                        <div class="p-4 rounded-2xl bg-pastelBlue-50 dark:bg-slate-700">
+                            <div class="text-2xl font-extrabold text-pastelBlue-600 dark:text-pastelBlue-300">${correct}/${total}</div>
+                            <div class="text-xs text-slate-500">Điểm số</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-emerald-50 dark:bg-slate-700">
+                            <div class="text-2xl font-extrabold text-emerald-600">${accuracy}%</div>
+                            <div class="text-xs text-slate-500">Độ chính xác</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-rose-50 dark:bg-slate-700">
+                            <div class="text-2xl font-extrabold text-rose-600">${incorrect}</div>
+                            <div class="text-xs text-slate-500">Câu sai</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-pastelOrange-50 dark:bg-slate-700">
+                            <div class="text-2xl font-extrabold text-pastelOrange-600">${formatDuration(t.timerSeconds)}</div>
+                            <div class="text-xs text-slate-500">Thời gian làm</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap justify-center gap-3 pt-2">
+                        ${wrongVocabIds.length > 0 ? `
+                            <button onclick="startMockTest(${JSON.stringify(wrongVocabIds).replace(/"/g, '&quot;')})" class="px-5 py-3 rounded-xl bg-rose-500 hover:bg-rose-600 text-white text-sm font-bold shadow-xs">
+                                <i class="fas fa-redo mr-1"></i> Retry Incorrect Questions (${wrongVocabIds.length})
+                            </button>
+                        ` : ''}
+                        <button onclick="sessionState.test.finished = false; renderCurrentView();" class="px-5 py-3 rounded-xl bg-pastelBlue-500 hover:bg-pastelBlue-600 text-white text-sm font-bold">
+                            Tạo bài kiểm tra mới
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Detailed Answer Review -->
+                <div class="space-y-3">
+                    <h3 class="font-bold text-lg text-slate-800 dark:text-white">Chi tiết từng câu trả lời</h3>
+                    ${t.questions.map((q, idx) => {
+                        const userChoice = t.userAnswers[idx];
+                        const isRight = userChoice === q.correctIndex;
+                        return `
+                            <div class="bg-white dark:bg-slate-800 rounded-2xl p-5 border-l-4 ${isRight ? 'border-l-emerald-500' : 'border-l-rose-500'} border border-slate-200 dark:border-slate-700 space-y-2">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-bold ${isRight ? 'text-emerald-600' : 'text-rose-600'}">
+                                        Câu ${idx + 1} • ${isRight ? 'CHÍNH XÁC' : 'CHƯA ĐÚNG'} (Unit ${q.item.unit})
+                                    </span>
+                                    <span class="text-xs font-bold text-slate-500">${escapeHTML(q.item.word)} — ${escapeHTML(q.item.vietnamese)}</span>
+                                </div>
+                                <p class="text-sm font-semibold text-slate-800 dark:text-white">${escapeHTML(q.prompt)}</p>
+                                <div class="text-xs space-y-1 pt-1">
+                                    <p class="${isRight ? 'text-emerald-600 font-semibold' : 'text-rose-500'}">
+                                        Bạn chọn: ${userChoice !== undefined ? escapeHTML(q.options[userChoice]) : '<em>Bỏ trống</em>'}
+                                    </p>
+                                    ${!isRight ? `<p class="text-emerald-600 font-semibold">Đáp án đúng: ${escapeHTML(q.options[q.correctIndex])}</p>` : ''}
+                                </div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            </div>
+        `;
+    }
+
+    // 2. ACTIVE TEST SCREEN
+    if (t.active) {
+        const q = t.questions[t.currentIndex];
+        const chosen = t.userAnswers[t.currentIndex];
+        const letters = ['A', 'B', 'C', 'D'];
+
+        return `
+            <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Left/Main Question Panel -->
+                <div class="lg:col-span-2 space-y-4">
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 border border-slate-200 dark:border-slate-700 flex items-center justify-between">
+                        <span class="font-bold text-sm text-pastelBlue-600 dark:text-pastelBlue-300">
+                            Câu ${t.currentIndex + 1} / ${t.questions.length}
+                        </span>
+                        <div class="flex items-center gap-3">
+                            ${t.useTimer ? `<span class="px-3 py-1 rounded-xl bg-pastelOrange-100 text-pastelOrange-600 text-xs font-mono font-bold"><i class="fas fa-clock mr-1"></i><span id="testTimerDisplay">${formatDuration(t.timerSeconds)}</span></span>` : ''}
+                            <button onclick="toggleTestFlag()" class="px-3 py-1.5 rounded-xl text-xs font-semibold border ${t.flagged[t.currentIndex] ? 'bg-amber-100 border-amber-400 text-amber-700' : 'bg-slate-50 dark:bg-slate-700 border-slate-200 dark:border-slate-600 text-slate-500'}">
+                                <i class="fas fa-flag mr-1"></i> ${t.flagged[t.currentIndex] ? 'Đã gắn cờ' : 'Flag'}
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 space-y-6">
+                        <div>
+                            <p class="text-xs font-semibold text-slate-400 mb-2">${q.subPrompt}</p>
+                            <h3 class="text-xl font-bold text-slate-800 dark:text-white leading-snug">${escapeHTML(q.prompt)}</h3>
+                        </div>
+
+                        <div class="space-y-3">
+                            ${q.options.map((opt, idx) => {
+                                const isSelected = chosen === idx;
+                                return `
+                                    <button onclick="selectTestAnswer(${idx})" class="w-full text-left p-4 rounded-2xl border-2 transition-all flex items-center gap-3.5 ${isSelected ? 'bg-pastelBlue-50 dark:bg-pastelBlue-900/30 border-pastelBlue-500 text-pastelBlue-800 dark:text-pastelBlue-200 font-semibold' : 'bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 hover:border-pastelBlue-300'}">
+                                        <span class="w-8 h-8 rounded-xl flex items-center justify-center text-xs font-bold shrink-0 ${isSelected ? 'bg-pastelBlue-500 text-white' : 'bg-white dark:bg-slate-600 text-slate-600 dark:text-slate-200'}">
+                                            ${letters[idx]}
+                                        </span>
+                                        <span class="text-sm sm:text-base">${escapeHTML(opt)}</span>
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between">
+                            <button onclick="sessionState.test.currentIndex = Math.max(0, ${t.currentIndex - 1}); renderCurrentView();" ${t.currentIndex === 0 ? 'disabled' : ''} class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-700 text-sm font-semibold disabled:opacity-40">
+                                <i class="fas fa-arrow-left mr-1"></i> Câu trước
+                            </button>
+                            <button onclick="sessionState.test.currentIndex = Math.min(${t.questions.length - 1}, ${t.currentIndex + 1}); renderCurrentView();" ${t.currentIndex === t.questions.length - 1 ? 'disabled' : ''} class="px-4 py-2.5 rounded-xl bg-pastelBlue-500 text-white text-sm font-semibold disabled:opacity-40">
+                                Câu tiếp <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Question Navigator -->
+                <div class="bg-white dark:bg-slate-800 rounded-3xl p-5 border border-slate-200 dark:border-slate-700 flex flex-col justify-between space-y-5 h-fit">
+                    <div>
+                        <h4 class="font-bold text-sm text-slate-800 dark:text-white mb-3">Question Navigator</h4>
+                        <div class="grid grid-cols-5 gap-2 max-h-72 overflow-y-auto pr-1">
+                            ${t.questions.map((_, i) => {
+                                const hasAns = t.userAnswers[i] !== undefined;
+                                const isFlag = t.flagged[i];
+                                let cls = "bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300";
+                                if (hasAns) cls = "bg-pastelBlue-500 text-white font-bold";
+                                if (i === t.currentIndex) cls += " ring-2 ring-pastelOrange-400";
+                                return `
+                                    <button onclick="sessionState.test.currentIndex = ${i}; renderCurrentView();" class="relative h-9 rounded-xl text-xs transition-all ${cls}">
+                                        ${i + 1}
+                                        ${isFlag ? '<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amber-400"></span>' : ''}
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-700 flex flex-wrap gap-3 text-[11px] text-slate-500">
+                            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-pastelBlue-500 inline-block"></span> Đã làm (${Object.keys(t.userAnswers).length})</span>
+                            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-slate-200 dark:bg-slate-600 inline-block"></span> Chưa làm</span>
+                            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block"></span> Flagged</span>
+                        </div>
+                    </div>
+
+                    <button onclick="confirmSubmitTest()" class="w-full py-3.5 rounded-2xl bg-pastelOrange-500 hover:bg-pastelOrange-600 text-white font-bold text-sm shadow-md">
+                        <i class="fas fa-paper-plane mr-1.5"></i> Submit Test
+                    </button>
+                </div>
+            </div>
+        `;
+    }
+
+    // 3. TEST CONFIGURATION SCREEN
+    const availableWords = VOCAB_DB.filter(w => t.selectedUnits.includes(w.unit)).length;
+
+    return `
+        <div class="max-w-3xl mx-auto bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 space-y-6">
+            <div>
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-purple-100 text-purple-700">Comprehensive Exam Simulation</span>
+                <h2 class="text-2xl font-extrabold text-slate-800 dark:text-white mt-2">Chế độ Kiểm tra Tổng hợp (Test Mode)</h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Kết hợp ngẫu nhiên cả 4 dạng câu hỏi (Định nghĩa Anh, Từ vựng, Ngữ cảnh, Việt-Anh). Không hiển thị đáp án trong khi thi.</p>
+            </div>
+
+            <!-- Unit Selection -->
+            <div>
+                <div class="flex items-center justify-between mb-2">
+                    <label class="text-xs font-bold uppercase text-slate-500">1. Chọn các Unit muốn kiểm tra (${availableWords} từ khả dụng)</label>
+                    <div class="flex gap-2">
+                        <button onclick="selectAllTestUnits(true)" class="text-xs font-semibold text-pastelBlue-600 hover:underline">Chọn tất cả 16 Units</button>
+                        <span class="text-slate-300">|</span>
+                        <button onclick="selectAllTestUnits(false)" class="text-xs font-semibold text-slate-500 hover:underline">Chỉ Unit 1</button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    ${UNITS_META.map(u => {
+                        const active = t.selectedUnits.includes(u.unit);
+                        return `
+                            <button onclick="toggleTestUnit(${u.unit})" class="p-2.5 rounded-xl border text-left transition-all ${active ? 'bg-pastelBlue-50 dark:bg-pastelBlue-900/30 border-pastelBlue-500 text-pastelBlue-700 dark:text-pastelBlue-200 font-semibold' : 'bg-slate-50 dark:bg-slate-700/40 border-slate-200 dark:border-slate-600 text-slate-600 dark:text-slate-300'}">
+                                <div class="text-xs font-bold">Unit ${u.unit}</div>
+                                <div class="text-[11px] truncate opacity-80">${u.title}</div>
+                            </button>
+                        `;
+                    }).join('')}
+                </div>
+            </div>
+
+            <!-- Question Count & Timer -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-500 mb-2">2. Số lượng câu hỏi</label>
+                    <div class="grid grid-cols-5 gap-1.5">
+                        ${['10', '20', '30', '50', 'all'].map(opt => `
+                            <button onclick="sessionState.test.countOption = '${opt}'; renderCurrentView();" class="py-2.5 rounded-xl text-xs font-bold border ${t.countOption === opt ? 'bg-pastelBlue-500 text-white border-pastelBlue-500' : 'bg-slate-50 dark:bg-slate-700 border-slate-200 dark:border-slate-600'}">
+                                ${opt === 'all' ? 'All' : opt}
+                            </button>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-500 mb-2">3. Bộ đếm thời gian (Timer)</label>
+                    <button onclick="sessionState.test.useTimer = !sessionState.test.useTimer; renderCurrentView();" class="w-full py-2.5 px-4 rounded-xl border text-xs font-bold flex items-center justify-between ${t.useTimer ? 'bg-pastelOrange-50 border-pastelOrange-400 text-pastelOrange-600' : 'bg-slate-50 dark:bg-slate-700 border-slate-200 text-slate-500'}">
+                        <span><i class="fas fa-stopwatch mr-1.5"></i> ${t.useTimer ? 'Đang bật đồng hồ tính giờ' : 'Tắt đồng hồ'}</span>
+                        <span>${t.useTimer ? 'ON' : 'OFF'}</span>
+                    </button>
+                </div>
+            </div>
+
+            <button onclick="startMockTest()" class="w-full py-4 rounded-2xl bg-gradient-to-r from-pastelBlue-500 to-pastelOrange-500 text-white font-bold text-sm shadow-md hover:opacity-95 transition-all">
+                <i class="fas fa-play-circle mr-1.5"></i> Bắt đầu làm bài kiểm tra (${t.countOption === 'all' ? availableWords : Math.min(Number(t.countOption), availableWords)} câu)
+            </button>
+        </div>
+    `;
+}
+
+/* -------------------- 8. PROGRESS & DATA VIEW -------------------- */
+function resetAllProgress() {
+    showConfirmModal(
+        "Reset toàn bộ tiến độ học tập?",
+        "Hành động này sẽ xóa vĩnh viễn trạng thái từ đã thuộc, lịch sử câu sai và kết quả bài kiểm tra trong trình duyệt.",
+        () => {
+            appState = JSON.parse(JSON.stringify(defaultState));
+            saveState();
+            applyTheme();
+            showToast("Đã đặt lại toàn bộ dữ liệu học tập!");
+            renderCurrentView();
+        }
+    );
+}
+
+function renderProgressView() {
+    const total = VOCAB_DB.length;
+    const known = VOCAB_DB.filter(w => appState.wordStatus[w.id] === 'known').length;
+    const review = VOCAB_DB.filter(w => appState.wordStatus[w.id] === 'review').length;
+    const viewed = VOCAB_DB.filter(w => appState.wordStatus[w.id] === 'viewed').length;
+    const unlearned = total - known - review - viewed;
+
+    return `
+        <div class="max-w-4xl mx-auto space-y-6">
+            <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-2xl font-extrabold text-slate-800 dark:text-white">Tiến độ & Lưu trữ cục bộ</h2>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Dữ liệu được tự động lưu vào localStorage trên thiết bị của bạn.</p>
+                </div>
+                <button onclick="resetAllProgress()" class="px-4 py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 border border-rose-200 text-xs font-bold">
+                    <i class="fas fa-trash-alt mr-1.5"></i> Reset Progress
+                </button>
+            </div>
+
+            <!-- Breakdown Cards -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
+                    <div class="text-2xl font-extrabold text-emerald-600">${known}</div>
+                    <div class="text-xs text-slate-500 mt-1">Đã ghi nhớ (Known)</div>
+                </div>
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
+                    <div class="text-2xl font-extrabold text-rose-500">${review}</div>
+                    <div class="text-xs text-slate-500 mt-1">Cần ôn tập (Review)</div>
+                </div>
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
+                    <div class="text-2xl font-extrabold text-pastelBlue-500">${viewed}</div>
+                    <div class="text-xs text-slate-500 mt-1">Đã xem qua</div>
+                </div>
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
+                    <div class="text-2xl font-extrabold text-slate-400">${unlearned}</div>
+                    <div class="text-xs text-slate-500 mt-1">Chưa học</div>
+                </div>
+            </div>
+
+            <!-- Test History Table -->
+            <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-200 dark:border-slate-700">
+                <h3 class="font-bold text-lg text-slate-800 dark:text-white mb-4">Lịch sử bài kiểm tra (Test History)</h3>
+                ${appState.testHistory.length === 0 ? `
+                    <p class="text-sm text-slate-500 py-4 text-center">Chưa có bài kiểm tra nào được ghi nhận.</p>
+                ` : `
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead>
+                                <tr class="border-b border-slate-200 dark:border-slate-700 text-xs uppercase text-slate-400">
+                                    <th class="py-3 px-2">Thời gian</th>
+                                    <th class="py-3 px-2">Phạm vi</th>
+                                    <th class="py-3 px-2">Điểm</th>
+                                    <th class="py-3 px-2">Chính xác</th>
+                                    <th class="py-3 px-2">Thời lượng</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 dark:divide-slate-700">
+                                ${appState.testHistory.map(h => `
+                                    <tr>
+                                        <td class="py-3 px-2 text-xs text-slate-500">${h.date}</td>
+                                        <td class="py-3 px-2 text-xs font-medium">${h.units.length === 16 ? 'All 16 Units' : 'Unit ' + h.units.join(', ')}</td>
+                                        <td class="py-3 px-2 font-bold text-pastelBlue-600">${h.score}/${h.total}</td>
+                                        <td class="py-3 px-2"><span class="px-2 py-0.5 rounded-full text-xs font-bold ${h.accuracy >= 80 ? 'bg-emerald-100 text-emerald-700' : 'bg-amber-100 text-amber-700'}">${h.accuracy}%</span></td>
+                                        <td class="py-3 px-2 text-xs font-mono text-slate-500">${h.duration}</td>
+                                    </tr>
+                                `).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                `}
+            </div>
+        </div>
+    `;
+}
+
+/**
+ * ============================================================================
+ * EVENT LISTENERS & INITIALIZATION
+ * ============================================================================
+ */
+document.addEventListener('DOMContentLoaded', () => {
+    applyTheme();
+    updateSidebarBadges();
+
+    // Navigation click handlers
+    document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const view = btn.getAttribute('data-view');
+            navigateTo(view);
+        });
+    });
+
+    // Mobile Sidebar toggle
+    const sidebar = document.getElementById('sidebar');
+    const overlay = document.getElementById('sidebarOverlay');
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        sidebar.classList.remove('-translate-x-full');
+        overlay.classList.remove('hidden');
+    });
+    const closeSidebar = () => {
+        sidebar.classList.add('-translate-x-full');
+        overlay.classList.add('hidden');
+    };
+    document.getElementById('closeSidebarBtn').addEventListener('click', closeSidebar);
+    overlay.addEventListener('click', closeSidebar);
+
+    // Dark mode buttons
+    document.getElementById('darkModeToggleDesktop').addEventListener('click', toggleDarkMode);
+    document.getElementById('darkModeToggleMobile').addEventListener('click', toggleDarkMode);
+
+    // Keyboard shortcuts for Learn & Flashcard modes
+    document.addEventListener('keydown', (e) => {
+        if (['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+
+        if (currentView === 'learn') {
+            if (e.key === 'ArrowRight') learnSetIndex(sessionState.learn.index + 1);
+            if (e.key === 'ArrowLeft') learnSetIndex(sessionState.learn.index - 1);
+        } else if (currentView === 'flashcards') {
+            if (e.key === 'ArrowRight') flashcardMove(1);
+            if (e.key === 'ArrowLeft') flashcardMove(-1);
+            if (e.key === ' ') {
+                e.preventDefault();
+                flipFlashcard();
+            }
+        }
+    });
+
+    // Initial render
+    renderCurrentView();
+});
+</script>
+</body>
+</html>
